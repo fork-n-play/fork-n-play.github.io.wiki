@@ -2,7 +2,8 @@
 
 `fork-n-play/trichess` has limited players for game (3) and is turn-based.
 
-* `master` – Empty, original repository
+* `master` – Empty, original repository  
+  Should contain `js` scripts too so I can change gh-pages and update new scripts from master.
 * `gh-pages` – Two API calls:
   - [`GET /repos/:owner/:repo`](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
   - [`GET /repos/:owner/:repo/forks`](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
