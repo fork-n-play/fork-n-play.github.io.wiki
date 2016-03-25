@@ -1,6 +1,6 @@
 ### Main repository
 
-`fork-n-play/trichess`
+`fork-n-play/trichess` has limited players for game (3) and is turn-based.
 
 * `master` – Empty, original repository
 * `gh-pages` – Two API calls:
@@ -12,20 +12,22 @@
 1. On main site I see "fork-n-play".
 1. I fork `fork-n-play/trichess` and got `xxxxxx/trichess`, I edit `gh-pages/README.md` with my profile to build site.
 1. Create personal token at https://github.com/settings/tokens and copy it.
-1. Access to gh-pages and paste the token.
+1. Open my gh-pages and paste the token.
 1. Site find an empty repo, ask for first move.
-1. First move and commit.
+1. First game move and commit (issue?).
 (site deny more moves)
 
 Second player join and move.
 
-1. I find a pull request in my `xxxxxx/trichess` so I merge (closed issue?).
+1. I find a pull request in my `xxxxxx/trichess` from `yyyyyy` so I merge (closed issue?).
 (site deny more moves)
 
 Third player join and move.
 
-1. I find a pull request in my `xxxxxx/trichess` so I merge (closed issue?).
+1. I find a pull request in my `xxxxxx/trichess` from `zzzzzz` so I merge (closed issue?).
 1. Site ask for my second move.
+1. Fourth game move and commit (issue?).
+(site deny more moves)
 
 #### Flow joiner yyyyyy:
 
@@ -34,7 +36,19 @@ Third player join and move.
 1. Create personal token at https://github.com/settings/tokens and copy it.
 1. Access to gh-pages and paste the token.
 1. Site find first move, ask for second move.
-1. Second move and pull request (issue) to `xxxxxx/trichess`.
+1. Second game move and pull request (issue) to `xxxxxx/trichess`.
+(site deny more moves)
+
+Third player join and move.
+
+1. (optional) I find game repository `xxxxxx/trichess` changed (https://developer.github.com/v3/git/refs/#update-a-reference) so I update and see the move.
+(site deny more moves)
+
+First player make his second move.
+
+1. I find game repository `xxxxxx/trichess` changed (https://developer.github.com/v3/git/refs/#update-a-reference) so I  update and see the move(s).
+1. Site ask for my second move.
+1. Fifth game move and pull request (issue) to `xxxxxx/trichess`.
 (site deny more moves)
 
 #### Flow joiner zzzzzz:
@@ -44,13 +58,12 @@ Third player join and move.
 1. Create personal token at https://github.com/settings/tokens and copy it.
 1. Access to gh-pages and paste the token.
 1. Site find second move, ask for third move.
-1. Third move and pull request (issue) to `xxxxxx/trichess`.
+1. Third game move and pull request (issue) to `xxxxxx/trichess`.
 (site deny more moves)
 
-### Turns
+First player make his second move.
 
-* [watching-repositories](https://help.github.com/articles/watching-repositories/)  
-  When you watch a repository, you get notifications for any new **pull requests** and issues that are created, including those not mentioning you.
-
-* [create-a-pull-request](https://developer.github.com/v3/pulls/#create-a-pull-request)  
-  `POST /repos/:owner/:repo/pulls` – Required: the name of the tag.
+1. I find game repository `xxxxxx/trichess` changed (https://developer.github.com/v3/git/refs/#update-a-reference) so I  update and see the move(s).
+1. Site ask for my second move.
+1. Fifth game move and pull request (issue) to `xxxxxx/trichess`.
+(site deny more moves)
