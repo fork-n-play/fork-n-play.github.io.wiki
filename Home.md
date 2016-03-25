@@ -16,7 +16,7 @@ Welcome to the fork-n-play.github.io wiki!
 #### FATW OGRIT
 
 _Future Armored Tank Warfare_  
-_Ogre® Meet Git_
+_Ogre<sup>®</sup> Meet Git_
 
 > The image of the Ogre is registered trademarks. (http://www.sjgames.com/general/online_policy.html)
 
