@@ -4,6 +4,15 @@ Welcome to the fork-n-play.github.io wiki!
 
 > As far as the API is concerned, every pull request is an issue, but not every issue is a pull request.
 
+* Update only `master` branch  
+
+  ```js
+  function update(){
+    url = "https://api.github.com/repos/" + username + "/" + reponame + "/git/refs/heads/master";
+    getPATCH( url, playerRef, error, '{"sha":"' + systemSha + '"}' );
+  }
+  ```
+
 #### FATW OGRIT
 
 _Future Armored Tank Warfare_  
