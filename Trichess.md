@@ -66,9 +66,9 @@ First player make his second move.
 1. Third game move and pull request (issue) to `xxxxxx/trichess`.  
 (site deny more moves)
 
-First player make his second move.
+Second player make his second move.
 
 1. I find game repository `xxxxxx/trichess` changed (https://developer.github.com/v3/git/refs/#update-a-reference) so I  update and see the move(s).
 1. Site ask for my second move.
-1. Fifth game move and pull request (issue) to `xxxxxx/trichess`.  
+1. Sixth game move and pull request (issue) to `xxxxxx/trichess`.  
 (site deny more moves)
