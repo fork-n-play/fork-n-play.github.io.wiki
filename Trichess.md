@@ -29,7 +29,7 @@ Third player join and move.
 
 1. I find a pull request in my `xxxxxx/trichess` from `zzzzzz` so I merge (closed issue?).  
 1. Site ask for my second move.
-1. Fourth game move and commit (issue?).
+1. Fourth game move and commit (issue?).  
 (site deny more moves)
 
 #### `yyyyyy`
