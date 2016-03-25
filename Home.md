@@ -37,4 +37,9 @@ _Distributed Lore Tool_
 
 _American Football on Git_
 
-From Blood Bowl ([rulebook](http://www.bloodbowlonline.com/LivingRulebook5.pdf)) to Managerzone
+From Blood Bowl ([rulebook](http://www.bloodbowlonline.com/LivingRulebook5.pdf)) to Managerzone.
+
+* Leagues
+* Earnings
+* Training
+* Coach
