@@ -3,7 +3,7 @@
 `fork-n-play/trichess` has limited players for game (3) and is turn-based.
 
 * `master` – Empty, original repository  
-  Should contain `js` scripts too so I can change gh-pages and update new scripts from master.
+  - Should contain `js` scripts too so I can change gh-pages and update new scripts from master.
 * `gh-pages` – Two API calls:
   - [`GET /repos/:owner/:repo`](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
   - [`GET /repos/:owner/:repo/forks`](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
@@ -16,7 +16,7 @@
 1. I fork `fork-n-play/trichess` and got `xxxxxx/trichess`, I edit `gh-pages/README.md` with my profile to build site.
 1. Create personal token at https://github.com/settings/tokens and copy it.
 1. Open my gh-pages and paste the token.
-1. Site find an empty repo, ask for first move.
+1. Site find no moves, ask for first move.
 1. First game move and commit (issue?).  
 (site deny more moves)
 
