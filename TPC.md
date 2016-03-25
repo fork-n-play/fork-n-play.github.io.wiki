@@ -1,5 +1,3 @@
-## TPC
-
 _Three-Player Chess_ – https://en.wikipedia.org/wiki/Three-player_chess
 
 ### Main repository
