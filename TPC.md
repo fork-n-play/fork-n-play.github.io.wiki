@@ -10,6 +10,11 @@
   - [`GET /repos/:owner/:repo`](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
   - [`GET /repos/:owner/:repo/forks`](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
 
+### Options
+
+- Fork `fork-n-play/tpc` to host a match (or make your own variant).
+- Fork some `xxxxxx/tpc` to join game.
+
 ### Flow
 
 #### `xxxxxx`
