@@ -6,7 +6,7 @@ Welcome to the fork-n-play.github.io wiki!
 
 #### FATW OGRIT
 
-_Future Armored Tank Warfare_
+_Future Armored Tank Warfare_  
 _Ogre Meet Git_
 
 * [Rulebook](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_rulebook.pdf)  
