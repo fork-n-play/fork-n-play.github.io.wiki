@@ -1,4 +1,4 @@
-_Three-Player Chess_ – https://en.wikipedia.org/wiki/Three-player_chess
+[_Three-Player Chess_](https://en.wikipedia.org/wiki/Three-player_chess#Hexagonal_boards_with_quadrilateral_cells)
 
 ### Main repository
 
