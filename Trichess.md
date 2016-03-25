@@ -57,7 +57,8 @@ First player make his second move.
 
 #### `zzzzzz`
 
-1. On main site I see a fork (game) with `forks_count: 2` (need 1 more players) and "fork-n-play"
+1. On main site I see a fork (game) with `forks_count: 2` (need 1 more players) and "click-it".
+1. I go on xxxxxx/trichess and find the game is waiting for 1 more player, and "fork-n-play".
 1. I fork `xxxxxx/trichess` and got `zzzzzz/trichess`, I edit `gh-pages/README.md` with my profile to build site.
 1. Create personal token at https://github.com/settings/tokens and copy it.
 1. Access to gh-pages and paste the token.
