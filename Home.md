@@ -4,10 +4,14 @@ Welcome to the fork-n-play.github.io wiki!
 
 #### TRICHESS
 
-Flow
+Flow:
 
-1. `fork-n-play/trichess` is the empty repository
-1. I fork and need to update a file to build site.
+`fork-n-play/trichess` is the empty, original repository
+
+1. I fork and must host: edit `gh-pages/README.md` with your profile to build site.
+1. Create personal token at https://github.com/settings/tokens and copy it.
+1. Access to gh-pages and paste the token.
+1. 
 
 Turns
 
