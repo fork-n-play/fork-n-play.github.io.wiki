@@ -74,3 +74,13 @@ Second player make his second move.
 1. Site ask for my second move.
 1. Sixth game move and pull request (issue) to `xxxxxx/tpc`.  
 (site deny more moves)
+
+#### `wwwwww`
+
+1. On main site I see a fork (game) with `forks_count: 3` (need no more players).
+1. I go on xxxxxx/tpc and find the game is complete.
+1. I fork `xxxxxx/tpc` and got `wwwwww/tpc`, I edit `gh-pages/README.md` with my profile to build site.
+1. Create personal token at https://github.com/settings/tokens and copy it.
+1. Access to gh-pages and paste the token.
+1. Site find game is complete.   
+(site deny more moves)
