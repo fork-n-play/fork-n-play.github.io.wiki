@@ -1,8 +1,14 @@
 ### Culture
 
 - http://web.archive.org/web/20071020033845/http://www.cs.bris.ac.uk/~stefan/culture.html
+
 - https://forums.spacebattles.com/threads/culture-weapons.85426/
+
 - https://en.wikipedia.org/wiki/List_of_spacecraft_in_the_Culture_series
+
+- https://en.wikipedia.org/wiki/Mind_(The_Culture)  
+
+  > Minds can serve several different purposes, but Culture ships and habitats have one special attribute: the Mind and the ship or habitat are perceived as one entity
 
 ### Tribals
 
