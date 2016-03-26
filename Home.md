@@ -13,20 +13,6 @@ Welcome to the fork-n-play.github.io wiki!
   }
   ```
 
-#### FATW OGRIT
-
-_Future Armored Tank Warfare_  
-_Ogre<sup>®</sup> Meet Git_
-
-> The image of the Ogre is registered trademarks. (http://www.sjgames.com/general/online_policy.html)
-
-* [Rulebook](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_rulebook.pdf)  
-  This edition of Ogre includes the rules and map originally released as G.E.V., plus some material first introduced in the supplements Shockwave, Battlefields, and Ogre Reinforcement Pack.
-
-* [Scenarios](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_scenarios.pdf)
-
-* [Reference sheet](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_ref_sheet.pdf)
-
 #### DLT
 
 _Distributed Lore Tool_
