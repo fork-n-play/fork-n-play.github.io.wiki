@@ -54,11 +54,14 @@ _Ogre<sup>®</sup> Meet Git_
 
 #### `xxxxxx`
 
-1. On main site I see "fork-n-play".
-1. I fork `fork-n-play/gsv` and got `xxxxxx/gsv`, I edit `gh-pages/README.md` with my profile to build site.
-1. Create personal token at https://github.com/settings/tokens and copy it.
-1. Open my gh-pages and paste the token.
-1. Site find no galaxy, ask for new galaxy (seed ⇒ template).
-
-1. First game move and commit (issue?).  
-(site deny more moves)
+1. On main site I see "fork-n-play".  
+1. I fork `fork-n-play/gsv` and got `xxxxxx/gsv`, I edit `gh-pages/README.md` with my profile to build site.  
+1. Create personal token at https://github.com/settings/tokens and copy it.  
+1. Open my gh-pages and paste the token.  
+1. Site find no galaxy, ask for new galaxy (seed ⇒ template).  
+1. Generate and commit (issue?).  
+1. Site find no player, ask for join (seed ⇒ template).  
+1. Generate and commit (issue?).  
+1. Find no orders, ask for order.
+1. Order and commit (issue?).
+(site show progress)
