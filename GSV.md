@@ -63,5 +63,5 @@ _Ogre<sup>®</sup> Meet Git_
 1. Site find no player, ask for join (seed ⇒ template).  
 1. Generate and commit (issue?).  
 1. Find no orders, ask for order.
-1. Order and commit (issue?).
+1. Order and commit (issue?).  
 (site show progress)
