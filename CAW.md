@@ -1,9 +1,11 @@
-### DOG
+### CAW
 
-**Distributed Ogre<sup>®</sup> upon Git**  
-_Future Armored Tank Warfare_  
+**Cybernetic Attack Warfare**
 
-> The image of the Ogre is registered trademarks. http://www.sjgames.com/general/online_policy.html
+> The ultimate development of the tank-type weapon was the **Cybernetic Attack Vehicle**. 
+
+Distributed Ogre<sup>®</sup> upon Git, Future Armored Tank Warfare.  
+(The image of the Ogre is registered trademarks. http://www.sjgames.com/general/online_policy.html)
 
 * [Rulebook](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_rulebook.pdf)  
   This edition of Ogre includes the rules and map originally released as G.E.V., plus some material first introduced in the supplements Shockwave, Battlefields, and Ogre Reinforcement Pack.
@@ -22,6 +24,89 @@ _Future Armored Tank Warfare_
 * Tribes ⇄ Factions
 * Map sectors ⇄ Villages
 * Slow grow ⇄ Few vehicles
+
+### Entities
+
+#### Cyberanks
+
+* IMU – Independent Mobile Units.
+* CFU – Cybernetic Offensive Unit.
+* APT – Atomic-Powered Treads (90Km/h).
+* BPC – Meters of biphase carbide armor.
+
+### Scenario
+
+Cybernetic fighting unit on a strategic command post guarded by an armor battalion.
+
+* **Ogre Mark III** Offense  
+
+* **Armor Battalion** Defense  
+  20 Squads of infantry  
+  12 Armor Units  
+  1 Command Post
+  0 Cruise Missiles  
+
+* **Conditions**  
+  1. Offense complete victory (all destroyed)  
+  1. Offense victory (CP out and escape)  
+  1. Offense marginal victory (CP and CFU out)
+  1. Defense marginal victory (CP ok and CFU escape)
+  1. Defense victory (CP ok and CFU out)  
+  1. Defense complete victory (CP and 30 units ok and CFU out)
+
+### Units
+
+* Name/Image
+* Operationl/Disabled flag
+* Attack
+* Range
+* Movement
+* Defense
+
+#### Types
+
+* INF – Infantry  
+  
+
+* HVY – Heavy Tank  
+  Off, Def, Mov  
+
+* MSL – Missile Tank  
+  Def, Mis  
+
+* LT – Light Tank  
+  Scout ½  
+
+* SHVY – Superheavy Tank  
+  Split 2*
+
+* HWZ – Howitzer  
+  Heavy missile cannon 2*  
+
+* MHWZ – Mobile Howitzer  
+  Mobile missile cannon 2*
+
+* GEV – Ground Effect Vehicle  
+  Cross water, move twice
+
+* LGEV – Light GEV  
+  One man hovercraft
+
+* GEVPC – Hovercraft personnel carrier  
+  Three squads of infantry
+
+### Map
+
+* Geomorphic
+* Overlays
+
+#### Biomes
+
+* Roads (no terrain penalty)
+* Damaged Towns and forests (cut Roads)
+* Rubble (swamps)
+* Ridges (block some movement, not fire)
+* Streams (Slow some movement, not fire)
 
 ### Main repository
 
