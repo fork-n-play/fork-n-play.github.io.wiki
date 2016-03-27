@@ -12,7 +12,14 @@
 
 ### Tribals
 
-- https://www.tribals.it/
+*https://www.tribals.it/*
+
+* Expanding circular world ⇄ Expanding galaxy
+* Resources to build ships ⇄ Systems owned
+* Construction time ⇄ Schedule wall
+* Tribes ⇄ Factions
+* Systems ⇄ Villages
+* Slow grow ⇄ Few ships
 
 ### Ogre
 
@@ -27,3 +34,31 @@ _Ogre<sup>®</sup> Meet Git_
 * [Scenarios](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_scenarios.pdf)
 
 * [Reference sheet](http://www.sjgames.com/ogre/products/ogre6e/img/ogre_ref_sheet.pdf)
+
+### Main repository
+
+`fork-n-play/gsv` has unlimited players for game and is realtime.
+
+* `master` – Empty, original repository  
+  - Should contain `js` scripts too so I can change gh-pages and update new scripts from master.
+* `gh-pages` – Two API calls:
+  - [`GET /repos/:owner/:repo`](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
+  - [`GET /repos/:owner/:repo/forks`](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players) and `open_issues_count` (pending moves).
+
+### Options
+
+- Fork `fork-n-play/gsv` to host a galaxy (or make your own variant).
+- Fork some `xxxxxx/gsv` to join galaxy.
+
+### Flow
+
+#### `xxxxxx`
+
+1. On main site I see "fork-n-play".
+1. I fork `fork-n-play/gsv` and got `xxxxxx/gsv`, I edit `gh-pages/README.md` with my profile to build site.
+1. Create personal token at https://github.com/settings/tokens and copy it.
+1. Open my gh-pages and paste the token.
+1. Site find no galaxy, ask for new galaxy (seed ⇒ template).
+
+1. First game move and commit (issue?).  
+(site deny more moves)
