@@ -1,4 +1,4 @@
 #### [Home](Home)
   * **[TPC](TPC)** – Tree Player Chess
-  * **[CAW](CAW)** – Distributed Ogre on Git
+  * **[CAW](CAW)** – Cybernetic Attack Warfare
   * **[GSV](GSV)** – General System Vehicle
