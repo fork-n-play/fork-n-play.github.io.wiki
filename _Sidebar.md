@@ -1,7 +1,8 @@
 #### [Home](Home)
-  * **[TPC](TPC)**  
+  
+- **[TPC](TPC)**  
   _Tree Player Chess_
-  * **[CFU](CFU)**  
+- **[CFU](CFU)**  
   _Cybernetic Attack Warfare_
-  * **[GSV](GSV)**  
+  - **[GSV](GSV)**  
   _General System Vehicle_
