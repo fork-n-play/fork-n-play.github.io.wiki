@@ -18,14 +18,3 @@ Welcome to the fork-n-play.github.io wiki!
 _Distributed Lore Tool_
 
 * [Open_gaming](https://en.wikipedia.org/wiki/Open_gaming)
-
-#### GITFL
-
-_American Football on Git_
-
-From Blood Bowl ([rulebook](http://www.bloodbowlonline.com/LivingRulebook5.pdf)) to Managerzone.
-
-* Leagues
-* Earnings
-* Training
-* Coach
