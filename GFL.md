@@ -6,12 +6,29 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * Leagues
 * Earnings
 * Training
+* **Degrado!**
 * **Maxati!**
 * Stadiums
 * Coaches ?
 * Market
 
 ## Players
+
+**Roles**
+
+* Blitzers
+* Catchers
+* Throwers
+* Linemen
+
+**Actions**
+
+* Move
+* Block
+* Blitz (move + block)
+* Pass
+
+### Characteristics
 
 * **Movement Allowance (MA)**: This shows the number of squares the player may move in a turn.
 
@@ -31,12 +48,11 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 Additional
 
 * **Star Player Point (SPP)**  
-  * Passing completion
-  * Casualty
-  * Interception
-  * Touchdown
-  * MVP
-  * Titles
+  * 1 Passing completion
+  * 2 Casualty
+  * 2 Interception
+  * 3 Touchdown
+  * 5 MVP
     * 0–5 Rookie
     * 6–15 Experienced
     * 16–30 Veteran
@@ -44,6 +60,28 @@ Additional
     * 51–75 Star
     * 76–175 Super Star
     * 176+ Legend
+
+### Trainings
+
+* Improve characteristic
+* Degrade characteristic
+* Earn Skill
+
+### Templates
+
+**Races**
+
+* Humans
+* Elves
+* Orcs
+* Dwarfs
+* Undeads
+
+## Stadium
+
+* Cheerleader
+* Healer
+* Assistent coaches
 
 ## Main repository
 
