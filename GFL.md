@@ -6,11 +6,46 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * Leagues
 * Earnings
 * Training
+* **Maxati!**
 * Stadiums
 * Coaches ?
 * Market
 
-### Main repository
+## Players
+
+* **Movement Allowance (MA)**: This shows the number of squares the player may move in a turn.
+
+* **Strength (ST)**: A player’s Strength represents how physically powerful he is, and is used to block opponents.
+
+* **Agility (AG)**: The higher a player’s agility, the more likely they are to be able to avoid tackles attempted by other players, accurately throw the ball, and catch a ball that is thrown to them.
+
+* **Armour Value (AV)**: This shows the amount of armour the player is wearing. The higher the number, the more armour the player has on. Catchers, for example, wear little or no armour.
+
+* **Skills**: In addition to their characteristics, a player may have one or more skills, which represent special talents or abilities.  
+  * Block
+  * Catch
+  * Dodge
+  * Pass
+  * Sure Hands
+
+Additional
+
+* **Star Player Point (SPP)**  
+  * Passing completion
+  * Casualty
+  * Interception
+  * Touchdown
+  * MVP
+  * Titles
+    * 0–5 Rookie
+    * 6–15 Experienced
+    * 16–30 Veteran
+    * 31–50 Emerging Star
+    * 51–75 Star
+    * 76–175 Super Star
+    * 176+ Legend
+
+## Main repository
 
 `fork-n-play/gfl` has unlimited players divided in leagues and is week-based.
 
@@ -25,7 +60,7 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 - Fork `fork-n-play/tpc` to host a match (or make your own variant).
 - Fork some `xxxxxx/tpc` to join game.
 
-### Flow
+## Flow
 
 #### `xxxxxx`
 
