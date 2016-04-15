@@ -1,5 +1,5 @@
 **GIT Football League**  
-American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/LivingRulebook5.pdf) attitude
+American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/LivingRulebook5.pdf) attitude.
 
 *www.managerzone.com*
 
@@ -25,20 +25,25 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 
 * Move
 * Block
-* Blitz (move + block)
+* Blitz (Move + Block)
 * Pass
 
 ### Characteristics
 
-* **Movement Allowance (MA)**: This shows the number of squares the player may move in a turn.
+* **Movement Allowance (MA)**  
+  This shows the number of squares the player may move in a turn.
 
-* **Strength (ST)**: A player’s Strength represents how physically powerful he is, and is used to block opponents.
+* **Strength (ST)**  
+  A player’s Strength represents how physically powerful he is, and is used to block opponents.
 
-* **Agility (AG)**: The higher a player’s agility, the more likely they are to be able to avoid tackles attempted by other players, accurately throw the ball, and catch a ball that is thrown to them.
+* **Agility (AG)**  
+  The higher a player’s agility, the more likely they are to be able to avoid tackles attempted by other players, accurately throw the ball, and catch a ball that is thrown to them.
 
-* **Armour Value (AV)**: This shows the amount of armour the player is wearing. The higher the number, the more armour the player has on. Catchers, for example, wear little or no armour.
+* **Armour Value (AV)**  
+  This shows the amount of armour the player is wearing. The higher the number, the more armour the player has on.
 
-* **Skills**: In addition to their characteristics, a player may have one or more skills, which represent special talents or abilities.  
+* **Skills**  
+  In addition to their characteristics, a player may have one or more skills, which represent special talents or abilities.  
   * Block
   * Catch
   * Dodge
