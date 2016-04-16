@@ -2,12 +2,15 @@
 American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/LivingRulebook5.pdf) attitude.
 
 * [Players](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#players)
-* [League](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#league)
-* [Team](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#teams)
+* [Playbook](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#playbook)
+* [Teams](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#teams)
+* [Generate League](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-league)
+* [Generate Team](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-team)
+* [Main repository](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#main-repository)
 * [Story](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#story)
 * [Flow](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#flow)
 
-*www.managerzone.com*
+**www.managerzone.com**
 
 * Leagues
 * Earnings
@@ -112,6 +115,10 @@ By default every variabile is at `any`.
 * Healer
 * Assistent coaches
 
+## Generate League
+
+## Generate Team
+
 ## Main repository
 
 `fork-n-play/gfl` has unlimited players in a massive league and is week-based.
@@ -149,16 +156,16 @@ Buy and sell players, train youths and prepare the next match.
 
 Second player join and move.
 
-1. I find a pull request in my `xxxxxx/tpc` from `yyyyyy` so I merge (closed issue?).  
-(site deny more moves)
+1. I find a pull request in my `xxxxxx/gfl` from `yyyyyy` so I merge (closed issue?).  
+(site wait for match time)
 
 #### `yyyyyy`
 
-1. On main site I see a fork (game) with `forks_count: 1` (need 2 more players) and "click-it".
-1. I go on `xxxxxx/tpc` and find the game is waiting for 2 more players, and "fork-n-play".
-1. I fork `xxxxxx/tpc` and got `yyyyyy/tpc`, I edit `gh-pages/README.md` with my profile to build site.
+1. On main site I see a fork (league) with `forks_count: 1` (need 1 more player) and "click-it".
+1. I go on `xxxxxx/gfl` and find the game is waiting for 1 more player, and "fork-n-play".
+1. I fork `xxxxxx/gfl` and got `yyyyyy/gfl`, I edit `gh-pages/README.md` with my team profile to build site.
 1. Create personal token at https://github.com/settings/tokens and copy it.
 1. Access to gh-pages and paste the token.
-1. Site find first move, ask for second move.
-1. Second game move and pull request (issue) to `xxxxxx/tpc`.  
-(site deny more moves)
+1. Site find a league and a team, ask for second team.
+1. Generate team and pull request (issue) to `xxxxxx/gfl`.  
+(site wait for match time)
