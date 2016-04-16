@@ -127,10 +127,15 @@ By default every variabile is at `any`.
 
 ## Generate League
 
+**Core file**
+
 * Days between matches
 * Gauges  
   * Characteristics (MA, ST, ecc.)
   * Skills
+
+**Templates**
+
 * Race templates (range for characteristics)
 
 ## Generate Team
@@ -138,6 +143,14 @@ By default every variabile is at `any`.
 * Select race: Template > team file.
 * Select roles for playbook > team file.
 * Check playbook > team file.
+
+## Match
+
+Match is scheduled `YYYY-MM-DDTHH:MM:SSZ`
+
+* Read first commit of team's files `until=YYYY-MM-DDTHH:MM:SSZ` (got 2 SHA).
+* Read SHA files and resolve.
+* Commit match.
 
 ## Story
 
@@ -184,4 +197,4 @@ Second player join and created a team.
 
 1. On my gh-pages I see the match has been played: I "click it".
 1. Site find no match file and play it.
-1. Read team 2 and have seed (commit??)
+1. You made a commit.
