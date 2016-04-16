@@ -115,10 +115,6 @@ By default every variabile is at `any`.
 * Healer
 * Assistent coaches
 
-## Generate League
-
-## Generate Team
-
 ## Main repository
 
 `fork-n-play/gfl` has unlimited players in a massive league and is week-based.
@@ -126,8 +122,22 @@ By default every variabile is at `any`.
 * `master` – Empty, original repository
   Should contain `js` scripts too so I can change gh-pages and update new scripts from master.
 * `gh-pages` – Two API calls:
-  * `GET /repos/:owner/:repo` shows `forks_count` (hosted games).
-  * `GET /repos/:owner/:repo/forks` shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
+  - [**`GET /repos/:owner/:repo`**](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
+  - [**`GET /repos/:owner/:repo/forks`**](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
+
+## Generate League
+
+* Days between matches
+* Gauges  
+  * Characteristics (MA, ST, ecc.)
+  * Skills
+* Race templates (range for characteristics)
+
+## Generate Team
+
+* Select race: Template > team file.
+* Select roles for playbook > team file.
+* Check playbook > team file.
 
 ## Story
 
@@ -154,7 +164,7 @@ Buy and sell players, train youths and prepare the next match.
 1. Generate team and commit.
 1. Site wait for second team.
 
-Second player join and move.
+Second player join and created a team.
 
 1. I find a pull request in my `xxxxxx/gfl` from `yyyyyy` so I merge (closed issue?).  
 (site wait for match time)
@@ -169,3 +179,9 @@ Second player join and move.
 1. Site find a league and a team, ask for second team.
 1. Generate team and pull request (issue) to `xxxxxx/gfl`.  
 (site wait for match time)
+
+#### Anybody (Own page)
+
+1. On my gh-pages I see the match has been played: I "click it".
+1. Site find no match file and play it.
+1. Read team 2 and have seed (commit??)
