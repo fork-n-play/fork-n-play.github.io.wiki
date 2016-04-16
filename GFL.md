@@ -27,6 +27,14 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * Throwers
 * Linemen
 
+**Races**
+
+* Humans
+* Elves
+* Orcs
+* Dwarfs
+* Undeads
+
 **Actions**
 
 * Move
@@ -64,27 +72,39 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
   * 2 Interception
   * 3 Touchdown
   * 5 MVP
-    * 0–5 Rookie
-    * 6–15 Experienced
-    * 16–30 Veteran
-    * 31–50 Emerging Star
-    * 51–75 Star
-    * 76–175 Super Star
-    * 176+ Legend
+    * Week record of something (points scored, yard passed/gained, blocks etc)
+
+* **Player level**
+  * 0–5 Rookie
+  * 6–15 Experienced
+  * 16–30 Veteran
+  * 31–50 Emerging Star
+  * 51–75 Star
+  * 76–175 Super Star
+  * 176+ Legend
+
+### Playbook
+
+A play means a formation, variables and roles.  
+You need at least 1 offensive, 1 defensive, 1 kick, 1 punt default plays.  
+Default playbook has no plays, you create and commit.  
+All plays are visible (anonymous?) (without variabile), pick any and adopt.  
+
+**Variables**
+
+By default every variabile is at `any`.
+
+* W-L-T
+* time
+* position
+* down
+* to go
 
 ### Trainings
 
 * Improve characteristic
 * Degrade characteristic
 * Earn Skill
-
-**Races**
-
-* Humans
-* Elves
-* Orcs
-* Dwarfs
-* Undeads
 
 ## Teams
 
@@ -126,3 +146,19 @@ Buy and sell players, train youths and prepare the next match.
 1. Site find no team, ask for team generation.
 1. Generate team and commit.
 1. Site wait for second team.
+
+Second player join and move.
+
+1. I find a pull request in my `xxxxxx/tpc` from `yyyyyy` so I merge (closed issue?).  
+(site deny more moves)
+
+#### `yyyyyy`
+
+1. On main site I see a fork (game) with `forks_count: 1` (need 2 more players) and "click-it".
+1. I go on `xxxxxx/tpc` and find the game is waiting for 2 more players, and "fork-n-play".
+1. I fork `xxxxxx/tpc` and got `yyyyyy/tpc`, I edit `gh-pages/README.md` with my profile to build site.
+1. Create personal token at https://github.com/settings/tokens and copy it.
+1. Access to gh-pages and paste the token.
+1. Site find first move, ask for second move.
+1. Second game move and pull request (issue) to `xxxxxx/tpc`.  
+(site deny more moves)
