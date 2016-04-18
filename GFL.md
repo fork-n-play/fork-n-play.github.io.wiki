@@ -105,21 +105,30 @@ By default every variabile is at `any`.
 
 #### Offense
 
-* I Formation
-  * Run (I,O,R,L)
-    * Key: Line blocks, FB, RB
-  * Play Action
-    * Key: Linebackers and backs, QB, Receiver
+**Run**
 
-* Pro Set
-  * Run
-  * Draw
-  * Pass
+Off keys: Line blocks, C snap, QB handoff or toss, FB, RB.
+Def keys: Line blocks, LB, DB, S.
 
-* Shotgun
-  * Pass
-  * Run
-  * Delay
+* Inside / Outside / End
+* Right / Left
+* Runner (QB, FB, RB, END)
+* Delay (Fake pass)
+
+**Pass**
+
+Off keys: Pass rush, C snap, QB throw, Receiver.
+Def keys: Pass rush, DB, LB, S.
+
+* Screen / Quick / Short / Long
+* Routes (Hook, In, Out, Slant, Post/Corner, Stop & Go) 
+* Receivers order
+
+**Formations**
+
+* Ends (Tight, Split)
+* Backs (1/2/3, i formation, pro set, T, Wing)
+* Snap (short/long) 
 
 #### Defense
 
