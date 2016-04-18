@@ -1,6 +1,8 @@
 **GIT Football League**  
 American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/LivingRulebook5.pdf) attitude.
 
+###### Table of contents
+
 * [Players](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#players)
 * [Playbook](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#playbook)
 * [Teams](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#teams)
@@ -163,11 +165,40 @@ Def keys: Pass rush, DB, LB, S.
 
 `fork-n-play/gfl` has unlimited players in a massive league and is week-based.
 
-* `master` – Empty, original repository
-  Should contain `js` scripts too so I can change gh-pages and update new scripts from master.
-* `gh-pages` – Two API calls:
-  - [**`GET /repos/:owner/:repo`**](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
-  - [**`GET /repos/:owner/:repo/forks`**](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
+#### `master`
+
+Empty, original repository, should contain `js` scripts too so I can change gh-pages and update new scripts from master.
+
+**Folders and Files**
+
+* `system`:    
+  generated: by the owner.  
+  commit: **`core.json`** **`template.humans.json`** **`script.js`**
+
+* `players`:
+  seeded: by `username` and his last team commit `SHA`.  
+  generated: at team generations, senior and youth type, you can sell (fixed price) and buy.  
+  commit: player files **`petrosh.1c4970164766393bea8beefea8a85194275cd620.1.json`**
+  
+* `teams`:
+  seeded: by `username` + `JSON.stringify(team-config)`.
+  generated: at team generation.  
+  commit: **`username.json`**
+
+* `matches`:
+  seeded: by player's teams last commit SHA.  
+  generated: by calendar
+  commit: **`petrosh.e3f1a0b23a065f3b52231249382bbb3ebf0ffe08.giampiex.d1bc0082b4b381b87afcc3f92b41068093adaec2.json`**
+
+#### `gh-pages`
+
+**Pages as guest**
+
+* Home: 
+
+**Two API calls**
+- [**`GET /repos/:owner/:repo`**](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
+- [**`GET /repos/:owner/:repo/forks`**](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players, must know if more players needed) and `open_issues_count` (pending moves).
 
 ## Generate League
 
@@ -190,7 +221,8 @@ Def keys: Pass rush, DB, LB, S.
 
 ## Match
 
-Match is scheduled `YYYY-MM-DDTHH:MM:SSZ`
+Kick off: `YYYY-MM-DDTHH:MM:SSZ`  
+Generated: at match page opening by owner, and kickoff is past.
 
 * Read first commit of team's files `until=YYYY-MM-DDTHH:MM:SSZ` (got 2 SHA).
 * Read SHA files and resolve.
