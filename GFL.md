@@ -103,6 +103,32 @@ By default every variabile is at `any`.
 * down
 * to go
 
+#### Offense
+
+* I Formation
+  * Run (I,O,R,L)
+    * Key: Line blocks, FB, RB
+  * Play Action
+    * Key: Linebackers and backs, QB, Receiver
+
+* Pro Set
+  * Run
+  * Draw
+  * Pass
+
+* Shotgun
+  * Pass
+  * Run
+  * Delay
+
+#### Defense
+
+**Formation**
+
+* 3-4 4
+* 4-3 4
+* 5-2 4
+
 ### Trainings
 
 * Improve characteristic
@@ -113,7 +139,7 @@ By default every variabile is at `any`.
 
 * Cheerleader
 * Healer
-* Assistent coaches
+* Assistant coaches
 
 ## Main repository
 
