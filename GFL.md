@@ -8,7 +8,6 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * [Teams](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#teams)
 * [Generate League](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-league)
 * [Generate Team](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-team)
-* [League Page](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#league-page)
 * [Main repository](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#main-repository)
 * [Story](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#story)
 * [Flow](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#flow)
@@ -200,7 +199,13 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
     * `strategy.json` modified on playbook, roster pages
     * `history.json` modified on match: matches, stats
 
+* `leagues/league/league.json`: stats
+  generated: at league generation
+  modified: never?
+
 * `leagues/league/rank.json`: Rank of this league, has participants list
+  generated: empty at league generation
+  modified: when a player join the league (join commit)
 
 * `leagues/league/rounds/`: Folder `YYYY-MM-DD` 
   seeded: by player's teams last commit SHA.  
@@ -212,11 +217,13 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 **Pages as guest**
 
-* Home: League page.  
-  * matches: round folders
-    * next matches: empty folders
-  * rank: rank file
-  * team page owner link (menu)
+* League: League page.  
+  * Show league stats
+  * Show rounds played `YYYY-MM-DD` with link and files number (played matches)
+  * Show ranks with team links
+  * Check league is running, start date is past and stop date is future
+    * No, stop
+    * Yes, get matches list for next match
 
 * Team: Team page.
   * stats (team file)
@@ -235,11 +242,18 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 **Pages as owner**
 
-* Home: League page.  
-  * matches: round folders
-    * next matches: empty folders
-  * rank: rank file
-  * team page owner link (menu)
+* League: League page.  
+  * Show league stats
+  * Show rounds played `YYYY-MM-DD` with link and files number (played matches)
+  * Show ranks with team links
+  * Check league is running, start date is past and stop date is future
+    * No, stop
+    * Yes, check last round played `YYYY-MM-DD` has `teams in rank / 2` files
+      * Yes, get next round date and get matches list for next round
+      * No, play remaining matches
+
+* Round: Round page.
+  * `YYYY-MM-DD`
 
 * Team: Team page.
   * stats (team file)
@@ -302,14 +316,6 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 * Select race: Template > team file + player files
 * Join league: if accepted > leagues/league/rank.json
 * Select roles for and plays > strategy file.
-
-## League page
-
-* Check league is running, start date is past and stop date is future
-  * No, show league rounds
-  * Yes, proceed
-* Show ranks and get matches list for next match
-* Check last round played `YYYY-MM-DD` and display matches played
 
 ## Match
 
