@@ -175,41 +175,46 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
   generated: by the owner.  
   commit: **`core.json`** **`template.humans.json`** **`script.js`**
 
-* `players`:  
-  seeded: by `username` and his last team commit `SHA`.  
+* `players`: Folder `petrosh.1c4970164766393bea8beefea8a85194275cd620.1.json`  
+  seeded: by `username`, his last team commit `SHA` and player number.  
   generated: at team generations, senior and youth type, you can sell (fixed price) and buy.  
-  commit: player files **`petrosh.1c4970164766393bea8beefea8a85194275cd620.1.json`**
+  files:
+    * `player.json` name, born, stats, maxing?
+    * `history.json` modified on match: evolution, aging, stats, matches
   
-* `teams`:  
+* `teams`: Folder `username`  
   seeded: by `username` + `JSON.stringify(team-config)`.  
   generated: at team generation.  
-  commit: **`username.json`**
+  files:
+    * `team.json` modified on team page
+    * `playbooks.json` modified on playbook page
+    * `roster.json` modified on roster page
+    * `history.json` modified on match: matches, stats
 
-* `matches`:  
+* `rounds`: Folder `YYYY-MM-DD` 
   seeded: by player's teams last commit SHA.  
-  generated: by calendar  
-  commit: **`petrosh.e3f1a0b23a065f3b52231249382bbb3ebf0ffe08.giampiex.d1bc0082b4b381b87afcc3f92b41068093adaec2.json`**
+  generated: on script when teams are all ok  
+  files:
+    * `username1.username2.json`: plays, summary
 
 #### `gh-pages`
 
 **Pages as guest**
 
 * Home: League page.  
-  * matches sorted (core file and script)
-  * next matches
-  * team owner link (script)
-  * league owner link
+  * matches: round folders
+    * next matches: empty folders
+  * team page owner link (menu)
 
 * Team: Team page.
   * stats (team file)
-  * players (team file point to player file)
-  * matches sorted (core file and script)
-  * next matches (core file and script)
+  * players: team roster file point to players folder
+  * matches: team history file
 
 * Player: Player page.
-  * stats (player file)
-  * team (player file)
-  * buy/sold history (player file)
+  * stats: player and history file
+  * team and matches: history file
+  * buy/sold: history file
 
 * Match: Match page.
   * stats (match file)
@@ -219,21 +224,19 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 **Pages as owner**
 
 * Home: League page.  
-  * matches sorted (core file and script)
-  * next matches
-  * team owner link (script)
-  * league owner link
+  * matches: round folders
+    * next matches: empty folders
+  * team page owner link (menu)
 
 * Team: Team page.
-  * stats (team stats file)
-  * players (team file point to player file)
-  * team matches sorted (core file and script)
-  * next team matches (core file and script)
+  * stats (team file)
+  * players: team roster file point to players folder
+  * matches: team history file
 
 * Player: Player page.
-  * stats (player file)
-  * team (player file)
-  * buy/sold history (player file)
+  * stats: player and history file
+  * team and matches: history file
+  * buy/sold: history file
 
 * Match: Match page with a match file.
   * stats (match file)
@@ -242,7 +245,10 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 * Match: Match page with no match file.
   * Match is played
-  * Committed: match file, teams stats file mods, player files mods
+  * Commit:
+    * match file
+    * teams history file
+    * players history file
 
 **Two API calls**
 - [**`GET /repos/:owner/:repo`**](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
