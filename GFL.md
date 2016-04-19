@@ -8,7 +8,7 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * [Teams](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#teams)
 * [Generate League](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-league)
 * [Generate Team](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-team)
-* [League Page](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#legue-page)
+* [League Page](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#league-page)
 * [Main repository](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#main-repository)
 * [Story](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#story)
 * [Flow](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#flow)
