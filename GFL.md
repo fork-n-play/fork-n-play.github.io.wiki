@@ -8,6 +8,7 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * [Teams](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#teams)
 * [Generate League](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-league)
 * [Generate Team](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-team)
+* [Generate Calendar](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#generate-calendar)
 * [Main repository](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#main-repository)
 * [Story](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#story)
 * [Flow](https://github.com/fork-n-play/fork-n-play.github.io/wiki/GFL#flow)
@@ -151,9 +152,18 @@ Def keys: Pass rush, DB, LB, S.
 
 ### Trainings
 
-* Improve characteristic
-* Degrade characteristic
-* Earn Skill
+**Improve characteristic**
+
+Select a characteristic or a skill for every player to develop between matches.  
+
+**Maxings**
+
+every characteristic maturation take race's probability for the characteristic and check the first number seeded by player last commit's SHA (even/odd).  
+If its maxed, write on player file (public).
+
+**Degrade characteristic**
+
+After reaching race's limit age, every birthday (at match) check for degrade.
 
 ## Teams
 
@@ -163,7 +173,7 @@ Def keys: Pass rush, DB, LB, S.
 
 ## Main repository
 
-`fork-n-play/gfl` has unlimited players in a massive league and is week-based.
+`fork-n-play/gfl` has unlimited players in massive leagues (or small divisions) and is match-based.
 
 #### `master`
 
@@ -171,27 +181,28 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 **Folders and Files**
 
-* `system`:  
+* `system/`:  
   generated: by the owner.  
-  commit: **`core.json`** **`template.humans.json`** **`script.js`**
+  commit: **`core.json`** **`templates.json`** **`script.js`**
 
-* `players`: Folder `petrosh.1c4970164766393bea8beefea8a85194275cd620.1.json`  
+* `players/`: Folder `username/`  
   seeded: by `username`, his last team commit `SHA` and player number.  
-  generated: at team generations, senior and youth type, you can sell (fixed price) and buy.  
+  generated: at team generations, Senior and Youth type, you can sell (fixed price) and buy.  
   files:
-    * `player.json` name, born, stats, maxing?
-    * `history.json` modified on match: evolution, aging, stats, matches
+    * `1.json` name, born, stats, maxing?  
+      modified on match: evolution, aging, stats, matches
   
-* `teams`: Folder `username`  
+* `teams/`: Folder `username/`  
   seeded: by `username` + `JSON.stringify(team-config)`.  
   generated: at team generation.  
   files:
     * `team.json` modified on team page
-    * `playbooks.json` modified on playbook page
-    * `roster.json` modified on roster page
+    * `strategy.json` modified on playbook, roster pages
     * `history.json` modified on match: matches, stats
 
-* `rounds`: Folder `YYYY-MM-DD` 
+* `leagues/league/rank.json`: Rank of this league, has participants list
+
+* `leagues/league/rounds/`: Folder `YYYY-MM-DD` 
   seeded: by player's teams last commit SHA.  
   generated: on script when teams are all ok  
   files:
@@ -204,11 +215,12 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 * Home: League page.  
   * matches: round folders
     * next matches: empty folders
+  * rank: rank file
   * team page owner link (menu)
 
 * Team: Team page.
   * stats (team file)
-  * players: team roster file point to players folder
+  * players: team strategy file point to players folder
   * matches: team history file
 
 * Player: Player page.
@@ -226,6 +238,7 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 * Home: League page.  
   * matches: round folders
     * next matches: empty folders
+  * rank: rank file
   * team page owner link (menu)
 
 * Team: Team page.
@@ -234,9 +247,9 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
   * matches: team history file
 
 * Player: Player page.
-  * stats: player and history file
-  * team and matches: history file
-  * buy/sold: history file
+  * stats: player file
+  * team and matches: player file
+  * buy/sold: player file
 
 * Match: Match page with a match file.
   * stats (match file)
@@ -258,29 +271,54 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 **Core file**
 
-* Days between matches
-* Gauges  
+* League  
+  * name (create folder)
+  * days between rounds (1+)
+  * start on `YYYY-MM-DD`
+  * stop on `YYYY-MM-DD` (calculate rounds)
+  * Conditions to join (should be even teams or somebody rest)
+    * joining in the middle is possibe?
+    * W-L-T
+    * created_at
+    * manually accept
+* Rolls
+* Player gauges  
   * Characteristics (MA, ST, ecc.)
   * Skills
+  * Physical stats (age, weight, ecc.)
+* Team gauges
+  * Plays
+  * Roster
 
 **Templates**
 
-* Race templates (range for characteristics)
+* Race
+  * Range for characteristics
+  * Probability of maxing for characteristics
+  * Race limits
 
 ## Generate Team
 
-* Select race: Template > team file.
-* Select roles for playbook > team file.
-* Check playbook > team file.
+* Select race: Template > team file + player files
+* Join league: if accepted > leagues/league/rank.json
+* Select roles for and plays > strategy file.
+
+## League page
+
+* Check league is running, start date is past and stop date is future
+  * No, show league rounds
+  * Yes, proceed
+* Show ranks and get matches list for next match
+* Check last round played `YYYY-MM-DD` and display matches played
 
 ## Match
 
 Kick off: `YYYY-MM-DDTHH:MM:SSZ`  
-Generated: at match page opening by owner, and kickoff is past.
+Generated: at match page opening by **ANY** owner, and kickoff is past.
 
 * Read first commit of team's files `until=YYYY-MM-DDTHH:MM:SSZ` (got 2 SHA).
-* Read SHA files and resolve.
-* Commit match.
+* Read SHA files and resolve seeding with a random number.
+* Commit match file, modify teams history files, modify player files.
 
 ## Story
 
@@ -290,8 +328,8 @@ Buy and sell players, train youths and prepare the next match.
 
 ### Options
 
-- Fork `fork-n-play/gfl` to host a league (or make your own variant).
-- Fork some `xxxxxx/gfl` to join a league.
+- Fork `fork-n-play/gfl` to host your leagues (or make your own variant).
+- Fork some `xxxxxx/gfl` to join any league.
 
 ## Flow
 
@@ -310,7 +348,7 @@ Buy and sell players, train youths and prepare the next match.
 Second player join and created a team.
 
 1. I find a pull request in my `xxxxxx/gfl` from `yyyyyy` so I merge (closed issue?).  
-(site wait for match time)
+1. League is found running (start dat is past) and with enough teams: commit empty round folder
 
 #### `yyyyyy`
 
