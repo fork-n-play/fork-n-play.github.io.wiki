@@ -17,8 +17,8 @@ American Football on Git with [Blood Bowl](http://www.bloodbowlonline.com/Living
 * Leagues
 * Earnings
 * Training
-* **Degrado!**
-* **Maxati!**
+* **Degrade!**
+* **Maxed!**
 * Stadiums
 * Coaches ?
 * Market
@@ -199,17 +199,22 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
     * `strategy.json` modified on playbook, roster pages
     * `history.json` modified on match: matches, stats
 
-* `leagues/league/league.json`: stats
-  generated: at league generation
+* `leagues/league/league.json`: stats  
+  generated: at league generation  
   modified: never?
 
-* `leagues/league/rank.json`: Rank of this league, has participants list
-  generated: empty at league generation
-  modified: when a player join the league (join commit)
+* `leagues/league/calendar.json`: stats  
+  generated: at league generation  
+  modified: never?  
+  commit: check rank and generate a match every n days
+
+* `leagues/league/rank.json`: Rank of this league, has participants list  
+  generated: empty at league generation  
+  modified: every match and when a player join the league (join commit)
 
 * `leagues/league/rounds/`: Folder `YYYY-MM-DD` 
   seeded: by player's teams last commit SHA.  
-  generated: on script when teams are all ok  
+  generated: on script at first match commit  
   files:
     * `username1.username2.json`: plays, summary
 
@@ -219,11 +224,11 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 * League: League page.  
   * Show league stats
-  * Show rounds played `YYYY-MM-DD` with link and files number (played matches)
+  * Show rounds list with links at past rounds
   * Show ranks with team links
-  * Check league is running, start date is past and stop date is future
-    * No, stop
-    * Yes, get matches list for next match
+
+* Round: Round page.
+  * list of matches with link (view/hide scores)
 
 * Team: Team page.
   * stats (team file)
@@ -244,16 +249,12 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 
 * League: League page.  
   * Show league stats
-  * Show rounds played `YYYY-MM-DD` with link and files number (played matches)
+  * Show rounds list with links at past rounds
   * Show ranks with team links
-  * Check league is running, start date is past and stop date is future
-    * No, stop
-    * Yes, check last round played `YYYY-MM-DD` has `teams in rank / 2` files
-      * Yes, get next round date and get matches list for next round
-      * No, play remaining matches
+  * If not playing and league accept entry, ask to join
 
 * Round: Round page.
-  * `YYYY-MM-DD`
+  * list of matches with link (view/hide scores)
 
 * Team: Team page.
   * stats (team file)
@@ -270,7 +271,7 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
   * team links (match file)
   * player links (match file)
 
-* Match: Match page with no match file.
+* Match: Match page with past date and no match file.
   * Match is played
   * Commit:
     * match file
@@ -291,15 +292,15 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
   * start on `YYYY-MM-DD`
   * stop on `YYYY-MM-DD` (calculate rounds)
   * Conditions to join (should be even teams or somebody rest)
-    * joining in the middle is possibe?
+    * joining in the middle is possible?
     * W-L-T
     * created_at
     * manually accept
 * Rolls
 * Player gauges  
-  * Characteristics (MA, ST, ecc.)
+  * Characteristics (MA, ST, etc.)
   * Skills
-  * Physical stats (age, weight, ecc.)
+  * Physical stats (age, weight, etc.)
 * Team gauges
   * Plays
   * Roster
