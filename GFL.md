@@ -177,6 +177,44 @@ After reaching race's limit age, every birthday (at match) check for degrade.
 #### `master`
 
 Empty, original repository, should contain `js` scripts too so I can change gh-pages and update new scripts from master.
+```
+core/
+  scripts/
+    init.js
+    jsoneditor.js
+    
+  styles/
+    style.css
+  json/
+    core-schema.json
+players/
+  petrosh/
+    1.json
+    2.json
+    ...
+  giampiex/
+    1.json
+    2.json
+    ...
+teams/
+  petrosh/
+    team.json
+    history.json
+    roster.json
+    strategy.json
+  giampiex/
+    team.json
+    history.json
+    roster.json
+    strategy.json
+leagues/
+  petrosh-league/
+    league.json
+    rank.json
+    rounds/
+      YYYY-MM-DD/
+        petrosh.giampiex.json
+```
 
 **Folders and Files**
 
@@ -221,6 +259,31 @@ Empty, original repository, should contain `js` scripts too so I can change gh-p
 #### `gh-pages`
 
 **Pages as guest**
+
+```
+index.html
+README.md
+/
+  index.html
+  owner/
+    index.html
+login/
+  index.html
+league/
+  index.html
+  owner/
+    index.html
+match/
+  index.html
+team/
+  index.html
+  owner/
+    index.html
+player/
+  index.html
+  owner/
+    index.html
+```
 
 * League: League page.  
   * Show league stats
