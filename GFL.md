@@ -271,17 +271,19 @@ login/
   index.html
 league/
   index.html
-  owner/
+  setup/
     index.html
 match/
   index.html
 team/
   index.html
-  owner/
+  setup/
+    index.html
+  strategy/
     index.html
 player/
   index.html
-  owner/
+  setup/
     index.html
 ```
 
