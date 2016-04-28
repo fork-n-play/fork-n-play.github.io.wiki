@@ -381,7 +381,7 @@ player/
 
 * Select race: Template > team file + player files
 * Join league: if accepted > leagues/league/rank.json
-* Select roles for and plays > strategy file.
+* Select roles and plays > strategy file.
 
 ## Match
 
