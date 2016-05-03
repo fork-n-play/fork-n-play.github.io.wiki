@@ -15,21 +15,22 @@
 
 http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 
-```
-152 PushEvent
-43 IssueCommentEvent
-37 CreateEvent
-29 PullRequestEvent
-23 PullRequestReviewCommentEvent
-26 WatchEvent
-9 DeleteEvent
-5 MemberEvent 
-7 ForkEvent
-7 IssuesEvent
-3 CommitCommentEvent
-2 GollumEvent
-2 ReleaseEvent
-```
+|Number|Tiles|Event|
+|:-:|:-:|:--|
+|152|13|PushEvent|
+|43|4|IssueCommentEvent|
+|37|5|CreateEvent|
+|29|2|PullRequestEvent|
+|23|2|PullRequestReviewCommentEvent|
+|26|2|WatchEvent|
+|9|1|DeleteEvent|
+|5|1|MemberEvent |
+|7|1|ForkEvent|
+|7|1|IssuesEvent|
+|3|0|CommitCommentEvent|
+|2|0|GollumEvent|
+|2|0|ReleaseEvent|
+
 
 `https://api.github.com/events`
 
