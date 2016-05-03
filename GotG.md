@@ -16,7 +16,7 @@
 http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 
 |Number|Tiles|Event|Icon|
-|:-:|:-:|:--|:-|
+|:-:|:-:|:--|:--|
 |152|13|PushEvent|[repo-push](https://octicons.github.com/icon/repo-push/)|
 |43|4|IssueCommentEvent|[issue-opened](https://octicons.github.com/icon/issue-opened/) + [comment](https://octicons.github.com/icon/comment/)|
 |37|5|CreateEvent|[pencil](https://octicons.github.com/icon/pencil/)|
