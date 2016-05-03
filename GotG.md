@@ -15,21 +15,21 @@
 
 http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 
-|Number|Tiles|Event|
-|:-:|:-:|:--|
-|152|13|PushEvent|
-|43|4|IssueCommentEvent|
-|37|5|CreateEvent|
-|29|2|PullRequestEvent|
-|23|2|PullRequestReviewCommentEvent|
-|26|2|WatchEvent|
-|9|1|DeleteEvent|
-|5|1|MemberEvent |
-|7|1|ForkEvent|
-|7|1|IssuesEvent|
-|3|0|CommitCommentEvent|
-|2|0|GollumEvent|
-|2|0|ReleaseEvent|
+|Number|Tiles|Event|Icon|
+|:-:|:-:|:--|:-|
+|152|13|PushEvent|[repo-push](https://octicons.github.com/icon/repo-push/)|
+|43|4|IssueCommentEvent|[issue-opened](https://octicons.github.com/icon/issue-opened/) + [comment](https://octicons.github.com/icon/comment/)|
+|37|5|CreateEvent|[pencil](https://octicons.github.com/icon/pencil/)|
+|29|2|PullRequestEvent|[repo-pull](https://octicons.github.com/icon/repo-pull/)|
+|23|2|PullRequestReviewCommentEvent|[git-pull-request](https://octicons.github.com/icon/git-pull-request/) + [comment](https://octicons.github.com/icon/comment/)|
+|26|2|WatchEvent|[eye](https://octicons.github.com/icon/eye/)|
+|9|1|DeleteEvent|[x](https://octicons.github.com/icon/x/)|
+|5|1|MemberEvent|[person](https://octicons.github.com/icon/person/)|
+|7|1|ForkEvent|[repo-forked](https://octicons.github.com/icon/repo-forked/)|
+|7|1|IssuesEvent|[issue-reopened](https://octicons.github.com/icon/issue-reopened/)|
+|3|0|CommitCommentEvent|[git-commit](https://octicons.github.com/icon/git-commit/)|
+|2|0|GollumEvent|[book](https://octicons.github.com/icon/book/)|
+|2|0|ReleaseEvent|[tag](https://octicons.github.com/icon/tag/)|
 
 
 `https://api.github.com/events`
