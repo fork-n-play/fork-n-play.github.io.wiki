@@ -15,22 +15,20 @@
 
 http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 
-stats
-
 ```
-135 PushEvent
-40 IssueCommentEvent
-33 CreateEvent
-27 PullRequestEvent
+152 PushEvent
+43 IssueCommentEvent
+37 CreateEvent
+29 PullRequestEvent
 23 PullRequestReviewCommentEvent
-24 WatchEvent
+26 WatchEvent
 9 DeleteEvent
 5 MemberEvent 
-6 ForkEvent
+7 ForkEvent
 7 IssuesEvent
 3 CommitCommentEvent
 2 GollumEvent
-1 ReleaseEvent
+2 ReleaseEvent
 ```
 
 `https://api.github.com/events`
