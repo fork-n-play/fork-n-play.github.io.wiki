@@ -1,4 +1,5 @@
 #### [Home](Home)
+- **[Git of the Goose](GotG)**
 - **[Three Player Chess](TPC)**  
 - **[GIT Football League](GFL)**  
 - **[Cybernetic Offensive Unit](CFU)**  
