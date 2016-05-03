@@ -15,21 +15,21 @@
 
 http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 
-|Number|Tiles|Event|Icon|
-|:-:|:-:|:--|:--|
-|152|13|PushEvent|[repo-push](https://octicons.github.com/icon/repo-push/)|
-|43|4|IssueCommentEvent|[issue-opened](https://octicons.github.com/icon/issue-opened/) + [comment](https://octicons.github.com/icon/comment/)|
-|37|5|CreateEvent|[pencil](https://octicons.github.com/icon/pencil/)|
-|29|2|PullRequestEvent|[repo-pull](https://octicons.github.com/icon/repo-pull/)|
-|23|2|PullRequestReviewCommentEvent|[git-pull-request](https://octicons.github.com/icon/git-pull-request/) + [comment](https://octicons.github.com/icon/comment/)|
-|26|2|WatchEvent|[eye](https://octicons.github.com/icon/eye/)|
-|9|1|DeleteEvent|[x](https://octicons.github.com/icon/x/)|
-|5|1|MemberEvent|[person](https://octicons.github.com/icon/person/)|
-|7|1|ForkEvent|[repo-forked](https://octicons.github.com/icon/repo-forked/)|
-|7|1|IssuesEvent|[issue-reopened](https://octicons.github.com/icon/issue-reopened/)|
-|3|0|CommitCommentEvent|[git-commit](https://octicons.github.com/icon/git-commit/)|
-|2|0|GollumEvent|[book](https://octicons.github.com/icon/book/)|
-|2|0|ReleaseEvent|[tag](https://octicons.github.com/icon/tag/)|
+|Number|Tiles|Event|Icon|Effect|
+|:-:|:-:|:--|:--|:--|
+|152|13|PushEvent|[repo-push](https://octicons.github.com/icon/repo-push/)|-|
+|43|4|IssueCommentEvent|[issue-opened](https://octicons.github.com/icon/issue-opened/) + [comment](https://octicons.github.com/icon/comment/)|< back|
+|37|5|CreateEvent|[pencil](https://octicons.github.com/icon/pencil/)|> forward|
+|29|2|PullRequestEvent|[repo-pull](https://octicons.github.com/icon/repo-pull/)|> double|
+|23|2|PullRequestReviewCommentEvent|[git-pull-request](https://octicons.github.com/icon/git-pull-request/) + [comment](https://octicons.github.com/icon/comment/)|< jump back|
+|26|2|WatchEvent|[eye](https://octicons.github.com/icon/eye/)|> jump forward|
+|9|1|DeleteEvent|[x](https://octicons.github.com/icon/x/)|stop turn|
+|5|1|MemberEvent|[person](https://octicons.github.com/icon/person/)|move again|
+|7|1|ForkEvent|[repo-forked](https://octicons.github.com/icon/repo-forked/)|move again|
+|7|1|IssuesEvent|[issue-reopened](https://octicons.github.com/icon/issue-reopened/)|back to start|
+|3|0|CommitCommentEvent|[git-commit](https://octicons.github.com/icon/git-commit/)|< back|
+|2|0|GollumEvent|[book](https://octicons.github.com/icon/book/)|> forward|
+|2|0|ReleaseEvent|[tag](https://octicons.github.com/icon/tag/)|> double|
 
 
 `https://api.github.com/events`
