@@ -83,5 +83,5 @@ http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 ## Rounds
 
 > Welcome!  
-  Today 5 January 2016, a new "Git of the Goose" round took place at 12:37:21 when <username> made a <PushEvent> on GitHub.  
-  A never seen before board was created and the round began for <999> players.
+  Today 5 January 2016, a new "Git of the Goose" round took place at *12:37:21* when *username* made a *PushEvent* on GitHub.  
+  A never seen before board was created and the round began for *999* players.
