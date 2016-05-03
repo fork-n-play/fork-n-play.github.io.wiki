@@ -13,22 +13,24 @@
 
 **Timeline Events**
 
-http://codepen.io/Petrosh/pen/KzrYZp?editors=0011
+http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 
-- created repository
-- commented on issue * 3
-- pushed to master * 7
-- forked * 2
-- merged pull request * 2
-- closed issue * 2
-- opened issue
-- created tag * 2
-- released (tag) * 2
-- made (public)
-- created branch
-- pushed to * 3
-- starred * 2
-- created repository
+stats
+
+```
+PushEvent 106
+IssueCommentEvent 33
+CreateEvent 25
+WatchEvent 18
+PullRequestEvent 17
+PullRequestReviewCommentEvent 16
+DeleteEvent 6
+MemberEvent 5
+ForkEvent 5
+GollumEvent 2
+CommitCommentEvent 3
+IssuesEvent 2
+```
 
 `https://api.github.com/events`
 
