@@ -18,18 +18,19 @@ http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 stats
 
 ```
-PushEvent 122
-IssueCommentEvent 39
-CreateEvent 30
-WatchEvent 21
-PullRequestEvent 23
-PullRequestReviewCommentEvent 23
-DeleteEvent 7
-MemberEvent 5
-ForkEvent 5
-GollumEvent 2
-CommitCommentEvent 3
-IssuesEvent 5
+135 PushEvent
+40 IssueCommentEvent
+33 CreateEvent
+27 PullRequestEvent
+23 PullRequestReviewCommentEvent
+24 WatchEvent
+9 DeleteEvent
+5 MemberEvent 
+6 ForkEvent
+7 IssuesEvent
+3 CommitCommentEvent
+2 GollumEvent
+1 ReleaseEvent
 ```
 
 `https://api.github.com/events`
