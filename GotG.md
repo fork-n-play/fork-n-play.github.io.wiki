@@ -139,6 +139,6 @@ http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 #### Data
 
 - setup.json
-- ranks.json
+- league.json
 - Players/username.json
 - Rounds/1462367069870.json
