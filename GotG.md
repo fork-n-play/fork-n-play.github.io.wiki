@@ -75,7 +75,7 @@ http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 }
 ```
 
-**Patrons**
+**Tokens**
 
 - http://codepen.io/Petrosh/pen/vGQPve?editors=0011  
   `[ { name: xxx, imageUrl: xxx, slug: xxx } ]`
@@ -85,3 +85,60 @@ http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
 > Welcome!  
   Today 5 January 2016, a new "Git of the Goose" round took place at *12:37:21* when *username* made a *PushEvent* on GitHub.  
   A never seen before board was created and the round began for *999* players.
+
+### Branches Files and Folders
+
+#### Master
+
+- Schema
+  - setup.json
+  - player.json
+  - round.json
+  - ranks.js
+- Scripts
+  - loader.js
+  - jsoneditor.js
+  - home.js
+  - login.js
+  - setup.js
+  - player.js
+  - player.setup.js
+  - round.js
+- Styles
+  - style.css
+
+**Setup Schema**
+
+```
+{
+  "rolls": [
+    { "name": "3d6" },
+  ],
+  "files": [
+    {
+      "title": "ranks",
+      "file": "ranks",
+      "day": [ "Sun" ] ,
+      "time": "10:10:00"
+    },
+    { "file": "player", },
+    { "file": "round", }
+  ]
+}
+```
+
+#### Gh-pages
+
+- index.html
+- Setup/index.html (org owner: manage schema/ranks, schema/player and schema/round)
+- Login.html
+- Round/index.html (org owner: play round, push data/Rounds/unixtime.json and modify data/ranks.json)
+- Player/index.html
+- Player/Setup.html (user owner: manage data/Players/username.json)
+
+#### Data
+
+- setup.json
+- ranks.json
+- Players/username.json
+- Rounds/1462367069870.json
