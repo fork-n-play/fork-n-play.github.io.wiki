@@ -13,7 +13,8 @@
 
 **Timeline Events**
 
-http://codepen.io/Petrosh/pen/xVQNjM?editors=0010
+Borad: http://codepen.io/Petrosh/pen/xVQNjM?editors=0010  
+Events: https://developer.github.com/v3/activity/events/types/
 
 |Number|Tiles|Event|Icon|Effect|
 |:-:|:-:|:--|:--|:--|
