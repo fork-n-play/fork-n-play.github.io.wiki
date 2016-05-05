@@ -83,6 +83,9 @@ Events: https://developer.github.com/v3/activity/events/types/
 
 ## Rounds
 
+- http://codepen.io/Petrosh/pen/jqXrwp?editors=0012  
+  `n = 2016-05-05T14:28:10.801Z > new Date(n).getTime() = u = 1462458490801 > new Date(u).toISOString()`
+
 > Welcome!  
   Today 5 January 2016, a new "Git of the Goose" round took place at *12:37:21* when *username* made a *PushEvent* on GitHub.  
   A never seen before board was created and the round began for *999* players.
@@ -140,6 +143,5 @@ Events: https://developer.github.com/v3/activity/events/types/
 #### Data
 
 - setup.json
-- league.json
 - Players/username.json
 - Rounds/1462367069870.json
