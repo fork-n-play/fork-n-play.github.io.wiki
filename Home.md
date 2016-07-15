@@ -29,10 +29,15 @@ var apiRepo = [apiRepos, repoOwner, repoName].join('/');
 
 ## Start
 
-**Repository and ref**
+**Reference**
 
 1. Request: `[apiRepo, 'git/refs/heads', 'master'].join('/')`
   - `master.object.sha`
+
+### Loader.js
+
+**Repository**
+
 1. Request: `apiRepo`  
   - `full_name`
   - `owner.type`
