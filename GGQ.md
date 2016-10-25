@@ -1,0 +1,103 @@
+## GitHub Galaxy Quest
+
+* Stars are troops: type = language
+* Distance is delta `created_at`
+
+System: <username>
+
+Star(s): **User**
+
+`/users/:username` > object
+
+```js
+{
+  "type": "User",
+  "public_repos": 57,
+  "public_gists": 53,
+  "followers": 6,
+  "following": 7,
+  "created_at": "2013-07-12T14:18:21Z",
+  "updated_at": "2016-07-07T14:51:05Z"
+}
+```
+
+Bodys: **Repos**
+
+`/users/:username/repos` > array  
+only `"fork": false` considered
+
+```js
+{
+  "size": 3080,
+  "stargazers_count": 1967,
+  "language": "JavaScript",
+  "forks_count": 463,
+  "open_issues_count": 30,
+  "subscribers_count": 78,
+  "default_branch": "master",
+  "homepage": "http://jlord.github.io/forkngo",
+  "has_issues": false,
+  "has_wiki": true,
+  "has_pages": false
+}
+```
+
+**Organizations**
+
+`/users/:username/orgs` > array
+
+```js
+{
+  "login": "substance",
+  "id": 1441591,
+  "url": "https://api.github.com/orgs/substance",
+  "description": ""
+}
+```
+
+**Events**
+
+`/users/:username/events/public` > array
+
+```js
+{
+  "type": "IssueCommentEvent",
+  "repo": {
+    "name": "substance/substance",
+  },
+  "payload": {
+    "action": "created"
+  }
+}
+```
+
+**Branches**
+
+Ability to reset some branches when org fork an org with double authentication (insert real GitHub password)
+
+master: system
+gh-pages: site
+users: users folders
+world: data folders
+home: home folders
+tavern: tavern folders
+dungeon: dungeons folders
+settings: settings
+modules: modules and references
+Fork-n-Play
+
+Forking and setting your region, add a map tile.
+
+Pull requests are subject to comments too (personal board)
+
+user creation: create users:<username>/user.json (personal board)
+world creation: create world:<username>.json (region map and history / encounters)
+home creation: create world:home/<username>.json (family tree)
+tavern creation: create world:tavern/<username>.json (encounters and messages)
+dungeon creation: create world:dungeon/<username>.json (adventure)
+Procedural steps
+1. Procedural for land: world data (biome, other layers, locations)
+1. Procedural for core locations: world data (encounters and patrons) and relative folder (home tavern and dungeon).
+1. Procedural for career: user data (character, owns)
+
+Home player page is personal profile gh-pages:README.md ➕ personal board at user creation commit ➕ personal region world:<username>/region.json (explore for home tavern and dungeon).
