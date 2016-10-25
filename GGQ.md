@@ -47,7 +47,7 @@ only `"fork": false` considered
 
 System: `<reponame>`
 
-`languages` > [object](https://api.github.com/repos/michael/github/languages)
+`/repos/:username/:reponame/languages` > [object](https://api.github.com/repos/michael/github/languages)
 ```js
 {
   "JavaScript": 136655,
@@ -56,7 +56,7 @@ System: `<reponame>`
 }
 ```
 
-`branches` > [array](https://api.github.com/repos/michael/github/branches)
+`/repos/:username/:reponame/branches` > [array](https://api.github.com/repos/michael/github/branches)
 ```js
 {
   "name": "master",
