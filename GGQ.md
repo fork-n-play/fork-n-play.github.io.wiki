@@ -1,13 +1,13 @@
 ## GitHub Galaxy Quest
 
-* Stars are troops: type = language
-* Distance is delta `created_at`
+* You conquer a repo and you control that stars
 
-System: <username>
-
-Star(s): **User**
-
+System: `<username>`  
 `/users/:username` > object
+
+* `followers` are friends stars he can summon (Attack)
+* `following` is regeneration rate of stars
+* Distance is delta `created_at`
 
 ```js
 {
@@ -21,10 +21,12 @@ Star(s): **User**
 }
 ```
 
-Bodys: **Repos**
-
+Bodys: **Repos**  
 `/users/:username/repos` > array  
 only `"fork": false` considered
+
+* `stargazers_count` are units: type = `language` (Attack)
+* `forks_count` are repo static defensive units: type = any
 
 ```js
 {
