@@ -22,7 +22,7 @@ System: `<username>`
 ```
 
 Bodys: **Repos**  
-`/users/:username/repos` > array  
+`/users/:username/repos` > [array](https://api.github.com/users/michael/repos)  
 only `"fork": false` considered
 
 * `stargazers_count` are units: type = `language` (Attack)
@@ -31,6 +31,7 @@ only `"fork": false` considered
 ```js
 {
   "size": 3080,
+  "created_at": "2012-03-06T18:08:53Z",
   "stargazers_count": 1967,
   "language": "JavaScript",
   "forks_count": 463,
