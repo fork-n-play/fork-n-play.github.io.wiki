@@ -2,12 +2,11 @@
 
 * You conquer a repo and you control that stars
 
-System: `<username>`  
+Player: `<username>`  
 `/users/:username` > object
 
 * `followers` are friends stars he can summon (Attack)
 * `following` is regeneration rate of stars
-* Distance is delta `created_at`
 
 ```js
 {
@@ -21,10 +20,11 @@ System: `<username>`
 }
 ```
 
-Bodys: **Repos**  
+Systems: **Repos**  
 `/users/:username/repos` > [array](https://api.github.com/users/michael/repos)  
 only `"fork": false` considered
 
+* Distance is delta `created_at`
 * `stargazers_count` are units: type = `language` (Attack)
 * `forks_count` are repo static defensive units: type = any
 
@@ -42,6 +42,17 @@ only `"fork": false` considered
   "has_issues": false,
   "has_wiki": true,
   "has_pages": false
+}
+```
+
+System: `<reponame>`
+
+Troops: [languages](https://api.github.com/repos/michael/github/languages)
+```js
+{
+  "JavaScript": 136655,
+  "HTML": 790,
+  "Shell": 676
 }
 ```
 
