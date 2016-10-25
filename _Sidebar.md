@@ -1,4 +1,7 @@
 #### [Home](Home)
+## Theory
+- **[Theory](Theory)**
+## Example
 - **[Git of the Goose](GotG)**
 - **[Three Player Chess](TPC)**  
 - **[GIT Football League](GFL)**  
