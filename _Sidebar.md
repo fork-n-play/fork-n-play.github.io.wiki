@@ -5,3 +5,4 @@
 - **[Cybernetic Offensive Unit](CFU)**  
   - **[General System Vehicle](GSV)**
 - **[Home Tavern & Dungeon](HTD)**
+- **[GitHub Galaxy Quest](GGQ)**
