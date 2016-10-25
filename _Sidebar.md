@@ -1,6 +1,7 @@
 #### [Home](Home)
 
 - **[Theory](Theory)**
+- **[Links](Links)**
 
 ## Example
 - **[Git of the Goose](GotG)**
