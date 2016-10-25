@@ -117,7 +117,7 @@ Cybernetic fighting unit on a strategic command post guarded by an armor battali
 
 * `gh-pages` – Two API calls:
   - [`GET /repos/:owner/:repo`](https://developer.github.com/v3/repos/#get) shows `forks_count` (hosted games).
-  - [`GET /repos/:owner/:repo/forks`](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players) and `open_issues_count` (pending moves).
+  - [`GET /repos/:owner/:repo/forks`](https://developer.github.com/v3/repos/forks/#list-forks) shows games along with `forks_count` (number of players) and `https://api.github.com/repos/:username/:reponame/pulls` (pending moves).
 
 ### Options
 
