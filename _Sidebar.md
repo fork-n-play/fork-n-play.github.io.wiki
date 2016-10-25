@@ -3,6 +3,7 @@
 - **[Theory](Theory)**
 - **[Links](Links)**
 - **[Json editor](Json-editor)**
+- **[Ideas](Ideas)**
 
 ## Example
 - **[Git of the Goose](GotG)**
