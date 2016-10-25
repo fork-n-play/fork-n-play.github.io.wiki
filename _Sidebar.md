@@ -1,5 +1,5 @@
 #### [Home](Home)
-## Theory
+
 - **[Theory](Theory)**
 
 ## Example
