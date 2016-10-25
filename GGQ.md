@@ -47,12 +47,23 @@ only `"fork": false` considered
 
 System: `<reponame>`
 
-Troops: [languages](https://api.github.com/repos/michael/github/languages)
+`languages` > [object](https://api.github.com/repos/michael/github/languages)
 ```js
 {
   "JavaScript": 136655,
   "HTML": 790,
   "Shell": 676
+}
+```
+
+`branches` > [array](https://api.github.com/repos/michael/github/branches)
+```js
+{
+  "name": "master",
+  "commit": {
+    "sha": "96cc1acdfdb2d76013858af38f900d7b4f513713",
+    "url": "https://api.github.com/repos/michael/github/commits/96cc1acdfdb2d76013858af38f900d7b4f513713"
+  }
 }
 ```
 
