@@ -1,6 +1,7 @@
 - [Rules](http://archive.is/GpFna)
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
 - https://en.wikipedia.org/wiki/Monopoly_(game)
+- [Original board](https://en.wikipedia.org/wiki/Monopoly_(game)#/media/File:DarrowPage1.png)
 
 ## Palyers
 
