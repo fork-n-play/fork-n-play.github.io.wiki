@@ -46,3 +46,5 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - 0.4 utility
 - 0.2 luxury tax
 - 0.2 income tax
+
+![](https://docs.google.com/drawings/d/16oxa7VopXId18kxyEvZGPIpptzt7-7R16EnxeK11pOE/pub?w=257&h=256)
