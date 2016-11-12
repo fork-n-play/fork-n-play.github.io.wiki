@@ -4,7 +4,7 @@
 
 ## Palyers
 
-Number of players 2 to 8 (average 5).
+Number of players 2 to 8.
 
 ## Board
 
@@ -30,3 +30,14 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 1. 3 yellow
 1. 3 green
 1. 2 blue
+
+## Averages for player
+
+- 4.4 streets
+- 1 corner
+- 1 railway
+- 0.6 chances
+- 0.6 community
+- 0.4 utility
+- 0.2 luxury tax
+- 0.2 income tax
