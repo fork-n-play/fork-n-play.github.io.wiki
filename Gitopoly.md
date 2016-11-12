@@ -12,15 +12,18 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 
 **Spaces: 18**
 
-- 4 railways
-- 2 utilities
 - 3 chances
 - 3 community
 - 1 luxury tax
 - 1 income tax
 - 4 corners
 
-**Streets: 22**
+**Properties: 28 (22+6)**
+
+- 4 railways
+- 2 utilities
+
+**Streets: 22, groups: 8**
 
 1. 2 brown
 1. 3 cyan
