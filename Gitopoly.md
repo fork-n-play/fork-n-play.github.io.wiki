@@ -1,0 +1,27 @@
+- [Rules](http://archive.is/GpFna)
+- [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
+
+## Board
+
+The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight properties: (twenty-two streets (grouped into eight color groups), four railway stations and two utilities), three Chance spaces, three Community Chest spaces, a Luxury Tax space, an Income Tax space, and the four corner squares: GO, (In) Jail/Just Visiting, Free Parking, and Go to Jail.
+
+**Spaces: 18**
+
+- 4 railways
+- 2 utilities
+- 3 chances
+- 3 community
+- 1 luxury tax
+- 1 income tax
+- 4 corners
+
+**Streets: 22**
+
+1. 2 brown
+1. 3 cyan
+1. 3 fucsia
+1. 3 orange
+1. 3 red
+1. 3 yellow
+1. 3 green
+1. 2 blue
