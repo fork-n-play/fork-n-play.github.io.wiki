@@ -69,3 +69,30 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - Corner (1 space)
 
 ![](https://docs.google.com/drawings/d/16oxa7VopXId18kxyEvZGPIpptzt7-7R16EnxeK11pOE/pub?w=644&h=260)
+
+## Rules
+
+- Choose token
+- Start with $1,500
+- If throw double move, execute and throw again (if double again go to jail)
+- Earn $200 if passing or landing on GO
+
+**Properties**
+
+- If unowned, buy for printed price (receive Title Deed) or go to auction
+- If owned, pay rent (pay double if all group owned, even if others streets are mortgaged)
+
+**Taxes**
+
+- Income, pay fixed $200
+
+**Buildings**
+
+- Build evenly (on not mortgaged)
+- To build hotels you need 4 houses on every street
+- Sell to bank for half the price (evenly)
+
+**Mortgages**
+
+- If unimproved can mortgage
+- Lift the mortgage paying the mortgage + 10% interest
