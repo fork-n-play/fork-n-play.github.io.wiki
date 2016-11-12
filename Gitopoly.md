@@ -1,5 +1,10 @@
 - [Rules](http://archive.is/GpFna)
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
+- https://en.wikipedia.org/wiki/Monopoly_(game)
+
+## Palyers
+
+Number of players 2 to 8 (average 5).
 
 ## Board
 
