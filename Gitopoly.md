@@ -25,14 +25,14 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 
 **Streets: 22, groups: 8**
 
-1. 2 brown
-1. 3 cyan
-1. 3 fucsia
-1. 3 orange
-1. 3 red
-1. 3 yellow
-1. 3 green
-1. 2 blue
+1. <span style="background-color:brown">2 brown</span>
+1. <span style="background-color:cyan">3 cyan</span>
+1. <span style="background-color:fucsia">3 fucsia</span>
+1. <span style="background-color:orange">3 orange</span>
+1. <span style="background-color:red">3 red</span>
+1. <span style="background-color:yellow">3 yellow</span>
+1. <span style="background-color:green">3 green</span>
+1. <span style="background-color:blue">2 blue</span>
 
 ## Averages for player
 
