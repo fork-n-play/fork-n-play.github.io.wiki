@@ -68,6 +68,8 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - Community (1 space)
 - Corner (1 space)
 
+**Classic board template**
+
 ![](https://docs.google.com/drawings/d/16oxa7VopXId18kxyEvZGPIpptzt7-7R16EnxeK11pOE/pub?w=644&h=260)
 
 ## Rules
