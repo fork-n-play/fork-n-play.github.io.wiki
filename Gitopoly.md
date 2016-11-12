@@ -1,7 +1,6 @@
 - [Rules](http://archive.is/GpFna)
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
 - https://en.wikipedia.org/wiki/Monopoly_(game)
-- [Original board](https://en.wikipedia.org/wiki/Monopoly_(game)#/media/File:DarrowPage1.png)
 
 ## Palyers
 
@@ -9,9 +8,9 @@ Number of players 2 to 8.
 
 ## Board
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/11/DarrowPage1.png)
-
 The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight properties: (twenty-two streets (grouped into eight color groups), four railway stations and two utilities), three Chance spaces, three Community Chest spaces, a Luxury Tax space, an Income Tax space, and the four corner squares: GO, (In) Jail/Just Visiting, Free Parking, and Go to Jail.
+
+![](https://upload.wikimedia.org/wikipedia/commons/1/11/DarrowPage1.png)
 
 **Spaces: 18**
 
