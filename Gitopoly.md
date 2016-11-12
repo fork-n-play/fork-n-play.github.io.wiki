@@ -33,6 +33,8 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 
 ## Averages for player
 
+**Spaces: 8**
+
 - 4.4 streets
 - 1 corner
 - 1 railway
