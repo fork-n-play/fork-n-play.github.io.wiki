@@ -122,7 +122,11 @@ The board can be simplified by turning it into a graph where the territories are
 
 ## Variations
 
-* **Capital Gisk**  
+* **Barbarians players NPC**
+  - Territory with 3 units
+  - Every turn start with 3 units
+
+* **Capital Grisk**  
   *FOR A SHORTER “WORLD DOMINATION” GAME*
   - Capture all opposing Headquarters
   - Capture any 2 opposing Headquarters (with 4 players)
