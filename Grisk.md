@@ -9,7 +9,8 @@
 ##Links
 
 - https://en.wikipedia.org/wiki/Risk_(game)
-- http://www.hasbro.com/common/instruct/risk.pdf
+- [Game rules](http://www.hasbro.com/common/instruct/risk.pdf)
+- [An Intelligent Artificial Player for the Game of Risk](http://www.ke.tu-darmstadt.de/lehre/arbeiten/diplom/2005/Wolf_Michael.pdf)
 
 ## Game
 
