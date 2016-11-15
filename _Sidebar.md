@@ -16,7 +16,7 @@
   - **[Cybernetic Offensive Unit](CFU)**  
     - **[General System Vehicle](GSV)**
   - **[GitHub Galaxy Quest](GGQ)**
-  - **[Gisk](Gisk)**
+  - **[Grisk](Grisk)**
 - **Lore**
   - **[Home Tavern & Dungeon](HTD)**
   - **[Vienna 1913](Vienna-1913)**
