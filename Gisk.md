@@ -1,6 +1,10 @@
 - [Units](#units)
+- [Attack](#attack)
 - [Map](#map)
 - [Cards](#cards)
+- [Fortifying](#fortifying)
+- [Variations](#variations)
+
 
 ##Links
 
@@ -53,14 +57,14 @@ Count the number of territories you currently occupy, then divide the total by t
 
 **Continents**
 
-|Continent|Bonus Armies|
-|:-:|:-:|
-|Asia|7|
-|North America|5|
-|Europe|5|
-|Africa|3|
-|Australia|2|
-|South America|2|
+|Continent|Bonus Armies|Access Points|
+|:-:|:-:|:-:|
+|Asia|7|5|
+|North America|5|3|
+|Europe|5|4|
+|Africa|3|3|
+|Australia|2|1|
+|South America|2|2|
 
 ## Cards
 
@@ -72,8 +76,11 @@ Count the number of territories you currently occupy, then divide the total by t
 
 **Trades (at the beginning of your turn)**
 
-- 3 cards collected: turn them in **or** wait.
-- 5 or 6 cards collected: must trade in **at least one set**, and **may trade in** a second set if you have one.
+|Cards collected|Probability of trade|Outcome|
+|:-:|:-:|:-:|
+|3|42.28%|trade *or* wait|
+|4|81.70%|trade *or* wait|
+|5+|100%|trade **at least one set**, and **may trade** a second|
 
 **Armies**
 
