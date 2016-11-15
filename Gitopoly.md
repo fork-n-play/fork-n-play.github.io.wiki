@@ -98,3 +98,30 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 
 - If unimproved can mortgage
 - Lift the mortgage paying the mortgage + 10% interest
+
+## Chances outcomes
+
+**Collect**
+
+- Collect $200 Advance to Go
+- Collect loans $150
+- Collect $100 won a competition
+- Collect $50 Bank pays you dividend
+
+**Advance**
+
+- Advance to x / y / z / w
+- Advance to nearest Utility: may buy or pay owner a total ten times the amount thrown (1d6)
+- Advance to nearest Railroad may buy or pay owner twice the rental
+
+**Jail**
+
+- Get out of Jail Free: may be kept
+- Go Back 3 Spaces
+- Go to Jail (do not collect $200)
+
+**Pay**
+
+- Pay $25 for each house and $100 for each hotel
+- Pay $15 poor tax
+- Pay $50 each player
