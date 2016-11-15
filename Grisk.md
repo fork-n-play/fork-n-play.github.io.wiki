@@ -59,6 +59,10 @@ The board can be simplified by turning it into a graph where the territories are
 
 ![](http://i.imgur.com/3mLSixj.png)
 
+**Procedural**
+
+![](http://i.imgur.com/MBSdsgk.jpg)
+
 **Continents**
 
 |Continent|Bonus Armies|Territory borders|bonus armies per border territory|
