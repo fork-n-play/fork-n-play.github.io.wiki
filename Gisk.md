@@ -41,6 +41,11 @@ Count the number of territories you currently occupy, then divide the total by t
 
 - You must have at least one more army in your territory than the number of dice you roll. 
 
+**The defender will roll either 1 or 2 white dice**
+
+- To roll 2 dice, he or she must have at least 2 armies on the territory under attack.
+- The attacker can never lose more than 2 armies on a single roll.
+
 ## Map
 
 - 6 continents divided into 42 territories.
@@ -81,4 +86,10 @@ Count the number of territories you currently occupy, then divide the total by t
 
 ## Fortifying
 
-- At the end of your turn move as many armies as you’d like from (only) one of your territories into (only) oneof your adjacent territories. 
+- At the end of your turn move as many armies as you’d like from (only) one of your territories into (only) oneof your adjacent territories.
+
+## Variations
+
+* **Capital Gisk**
+  *FOR A SHORTER “WORLD DOMINATION” GAME*
+  - To capture all opposing Headquarters-while still controlling your own.
