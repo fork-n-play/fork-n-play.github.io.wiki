@@ -37,8 +37,13 @@ When merge an Creation Pull request, system proceed with Activation:
 - ? Dungeons: append dungeon `<username>` object in `dungeon:dungeons.json
 
 **Procedural steps**
-1. Procedural for land: `world` data (biome, other layers, locations)
-1. Procedural for core locations: `world` data (encounters and patrons) and relative folder (home tavern and dungeon).
-1. Procedural for career: `user` data (character, owns)
 
-**Home player page** is personal profile `gh-pages:README.md` ➕ personal board at `user creation` commit ➕ from the region `world:<username>.json` (explore for homes taverns and dungeons).
+1. Procedural for land: `world` data (biome, other layers, locations)  
+1. Procedural for core locations: `world` data (encounters and patrons) and relative folder (home tavern and dungeon)  
+1. Procedural for career: `user` data (character, owns)  
+
+**Home player page**
+
+- Personal profile `gh-pages:README.md`
+- Personal board at `user creation` commit
+- From the region `world:<username>.json` (explore for homes taverns and dungeons).
