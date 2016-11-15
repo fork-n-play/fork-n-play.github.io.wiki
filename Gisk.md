@@ -55,6 +55,10 @@ Count the number of territories you currently occupy, then divide the total by t
 - 6 continents divided into 42 territories.
 - Each continent is a different color and contains from 4 to 12 territories.
 
+The board can be simplified by turning it into a graph where the territories are the nodes and the lines between nodes are the potential paths that can be taken from territory to territory.
+
+![](http://i.imgur.com/3mLSixj.png)
+
 **Continents**
 
 |Continent|Bonus Armies|Access Points|
