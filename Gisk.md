@@ -90,6 +90,6 @@ Count the number of territories you currently occupy, then divide the total by t
 
 ## Variations
 
-* **Capital Gisk**
+* **Capital Gisk**  
   *FOR A SHORTER “WORLD DOMINATION” GAME*
   - To capture all opposing Headquarters-while still controlling your own.
