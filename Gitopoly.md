@@ -1,3 +1,14 @@
+#### Table of Contents
+
+- [Links](#links)
+- [Players](#players)
+- [Board](#board)
+- [Averages for player](averages-for-player)
+- [Rules](rules)
+- [Chances outcomes](chances-outcomes)
+
+## Links
+
 - [Rules](http://archive.is/GpFna)
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
 - https://en.wikipedia.org/wiki/Monopoly_(game)
