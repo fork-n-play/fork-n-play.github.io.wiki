@@ -7,16 +7,16 @@
 
 #### Examples
 - **Classics**
-  - **[Git of the Goose](GotG)**  
-  - **[Three Player Chess](TPC)**  
+  - **[GotG – Git of the Goose](GotG)**  
+  - **[TPC – Three Player Chess](TPC)**  
   - **[Gitopoly](Gitopoly)**  
 - **Sports**
-  - **[GIT Football League](GFL)** 
+  - **[GFL – GIT Football League](GFL)** 
 - **War** 
-  - **[Cybernetic Offensive Unit](CFU)**  
-    - **[General System Vehicle](GSV)**
-  - **[GitHub Galaxy Quest](GGQ)**
+  - **[CFU – Cybernetic Offensive Unit](CFU)**  
+    - **[GSV – General System Vehicle](GSV)**
+  - **[GGQ – GitHub Galaxy Quest](GGQ)**
   - **[Grisk](Grisk)**
 - **Lore**
-  - **[Home Tavern & Dungeon](HTD)**
+  - **[HTD – Home Tavern & Dungeon](HTD)**
   - **[Vienna 1913](Vienna-1913)**
