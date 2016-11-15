@@ -25,12 +25,12 @@
 
 **Start**
 
-|Players|Units|Territories|
-|:-:|:-:|:-:|
-|3|35|14 each|
-|4|30|two 10 & two 11|
-|5|25|three 8 & two 9|
-|6|20|7 each|
+|Players|Units|Territories|Unit per territory|
+|:-:|:-:|:-:|:-:|
+|3|35|14|7/3+7/2|
+|4|30|two 10, two 11|3|
+|5|25|three 8, two 9|7/3+1/4|
+|6|20|7|6/3+1/2|
 
 **Reinforce**
 
