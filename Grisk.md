@@ -21,6 +21,13 @@
 2. Watch your enemies
 3. Fortify borders
 
+**Turns**
+
+1. Trading in Risk Cards
+1. Placing new Armies
+1. Attacking
+1. Fortifying
+
 ## Units
 
 **Start**
@@ -97,6 +104,17 @@ The board can be simplified by turning it into a graph where the territories are
 |5+|100%|trade one and **may** trade a second|
 
 **Armies**
+
+- By symbol
+
+|Symbol 1|Symbol 2|Symbol 3|Army Bonus|
+|:-:|:-:|:-:|:-:|
+|Infantry|Infantry|Infantry|4|
+|Cavalry|Cavalry|Cavalry|6|
+|Artillery|Artillery|Artillery|8|
+|Infantry|Cavalry|Artillery|10|
+
+- By set traded
 
 |Set traded in by anyone|Armies|
 |:-:|:-:|
