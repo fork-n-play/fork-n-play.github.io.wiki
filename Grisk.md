@@ -41,7 +41,7 @@
 
 **Reinforce**
 
-`Territory Reinforcements = max((Occupied Territories/3),3)`
+`Territory Reinforcements = max((Occupied Territories / 3), 3)`
 
 Count the number of territories you currently occupy, then divide the total by three (ignore any fraction).  
 **You will always receive at least 3 armies on a turn.**
@@ -53,6 +53,8 @@ Count the number of territories you currently occupy, then divide the total by t
 |15-17|5|
 
 ##Attack
+
+`Attacking Armies ∈ [1, min(Armies in Attacking Territory − 1, 3)]`
 
 **At least 1 Units at garrison**
 
