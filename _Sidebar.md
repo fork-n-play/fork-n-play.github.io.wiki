@@ -5,21 +5,27 @@
 - **[Json editor](Json-editor)**
 - **[Ideas](Ideas)**
 
-#### Examples
 ##### Classics
-- **[GotG – Git of the Goose](GotG)**  
-- **[TPC – Three Player Chess](TPC)**  
+- **[GotG](GotG)**  
+  *Git of the Goose*
+- **[TPC](TPC)**  
+  *Three Player Chess*
 - **[Gitopoly](Gitopoly)**
 
 ##### Sports
-- **[GFL – GIT Football League](GFL)**
+- **[GFL](GFL)**  
+  *GIT Football League*
 
 ##### War
-- **[CFU – Cybernetic Offensive Unit](CFU)**  
-- **[GSV – General System Vehicle](GSV)**
-- **[GGQ – GitHub Galaxy Quest](GGQ)**
+- **[CFU](CFU)**  
+  *Cybernetic Offensive Unit*
+- **[GSV](GSV)**  
+  *General System Vehicle*
+- **[GGQ](GGQ)**  
+  *GitHub Galaxy Quest*
 - **[Grisk](Grisk)**
 
 ##### Lore
-- **[HTD – Home Tavern & Dungeon](HTD)**
+- **[HTD](HTD)**  
+  *Home Tavern & Dungeon*
 - **[Vienna 1913](Vienna-1913)**
