@@ -11,7 +11,11 @@
 - https://en.wikipedia.org/wiki/Risk_(game)
 - http://www.hasbro.com/common/instruct/risk.pdf
 
-## Objective
+## Game
+
+- For 2 to 6 players 
+
+**Objective**
 
 1. Conquer whole continents
 2. Watch your enemies
