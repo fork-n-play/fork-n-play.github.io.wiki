@@ -1,3 +1,7 @@
+#### Table of Contents
+
+- [Game](#game)
+- [Links](#links)
 - [Units](#units)
 - [Attack](#attack)
 - [Map](#map)
@@ -53,7 +57,7 @@ Count the number of territories you currently occupy, then divide the total by t
 |12-14|4|
 |15-17|5|
 
-##Attack
+## Attack
 
 `Attacking Armies ∈ [1, min(Armies in Attacking Territory − 1, 3)]`
 
