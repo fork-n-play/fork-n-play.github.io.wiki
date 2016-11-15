@@ -13,7 +13,7 @@
 
 ## Game
 
-- For 2 to 6 players 
+- For 2 to 6 players (average 4)
 
 **Objective**
 
