@@ -1,19 +1,59 @@
 - https://en.wikipedia.org/wiki/Risk_(game)
 - http://www.hasbro.com/common/instruct/risk.pdf
 
-### Objective
+## Objective
 
 1. Conquer whole continents
 2. Watch your enemies
 3. Fortify borders
 
-### Map
+## Units
+
+**Start**
+
+|Players|Units|
+|:-:|:-:|
+|3|35|
+|4|30|
+|5|25|
+|6|20|
+
+**Reinforce**
+
+Count the number of territories you currently occupy, then divide the total by three (ignore any fraction).  
+**You will always receive at least 3 armies on a turn.**
+
+|Territories|Units|
+|:-:|:-:|
+|1-11|3|
+|12-14|4|
+|15-17|5|
+
+## Map
 
 - 6 continents divided into 42 territories.
 - Each continent is a different color and contains from 4 to 12 territories.
 
-### Cards
+## Cards
+
+**Deck**
 
 - 42 marked with a territory and a picture of Infantry, Cavalry, or Artillery
 - 2 “wild” cards marked with all three pictures
 - 12 Secret Mission cards used only in Secret Mission Risk
+
+**Trades (at the beginning of your turn)**
+
+- 3 cards collected: turn them in **or** wait.
+- 5 or 6 cards collected: must trade in **at least one set**, and **may trade in** a second set if you have one.
+
+**Armies**
+
+|Set traded|Armies|
+|:-:|:-:|
+|1|4|
+|2|6|
+|3|8|
+|4|10|
+|5|12|
+|6|15|
