@@ -51,6 +51,17 @@ Count the number of territories you currently occupy, then divide the total by t
 - 6 continents divided into 42 territories.
 - Each continent is a different color and contains from 4 to 12 territories.
 
+**Continents**
+
+|Continent|Bonus Armies|
+|:-:|:-:|
+|Asia|7|
+|North America|5|
+|Europe|5|
+|Africa|3|
+|Australia|2|
+|South America|2|
+
 ## Cards
 
 **Deck**
@@ -92,4 +103,8 @@ Count the number of territories you currently occupy, then divide the total by t
 
 * **Capital Gisk**  
   *FOR A SHORTER “WORLD DOMINATION” GAME*
+  - Capture all opposing Headquarters
+  - Capture any 2 opposing Headquarters (with 4 players)
+own.
   - To capture all opposing Headquarters-while still controlling your own.
+  - If at any point your Headquarters is captured by an opponent give your card to that opponent.
