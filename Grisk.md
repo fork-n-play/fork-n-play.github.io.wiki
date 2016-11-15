@@ -65,6 +65,10 @@ Count the number of territories you currently occupy, then divide the total by t
 - To roll 2 dice, he or she must have at least 2 armies on the territory under attack.
 - The attacker can never lose more than 2 armies on a single roll.
 
+**Player elimination**
+
+- If a player is eliminated, the attacker take player's Cards.
+
 ## Map
 
 - 6 continents divided into 42 territories.
