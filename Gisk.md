@@ -61,14 +61,14 @@ The board can be simplified by turning it into a graph where the territories are
 
 **Continents**
 
-|Continent|Bonus Armies|Access Points|
-|:-:|:-:|:-:|
-|Asia|7|5|
-|North America|5|3|
-|Europe|5|4|
-|Africa|3|3|
-|Australia|2|1|
-|South America|2|2|
+|Continent|Bonus Armies|Territory borders|bonus armies per border territory|
+|:-:|:-:|:-:|:-:|
+|Asia|7|5|1.4|
+|North America|5|3|1.7|
+|Europe|5|4|1.25|
+|Africa|3|3|1|
+|Australia|2|1|2|
+|South America|2|2|1|
 
 ## Cards
 
