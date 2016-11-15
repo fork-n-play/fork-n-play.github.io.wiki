@@ -57,3 +57,4 @@ Count the number of territories you currently occupy, then divide the total by t
 |4|10|
 |5|12|
 |6|15|
+|7+|+5|
