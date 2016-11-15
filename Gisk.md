@@ -49,7 +49,7 @@ Count the number of territories you currently occupy, then divide the total by t
 
 **Armies**
 
-|Set traded|Armies|
+|Set traded in by anyone|Armies|
 |:-:|:-:|
 |1|4|
 |2|6|
