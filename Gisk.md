@@ -35,6 +35,12 @@ Count the number of territories you currently occupy, then divide the total by t
 |12-14|4|
 |15-17|5|
 
+##Attack
+
+**At least 1 Units at garrison**
+
+- You must have at least one more army in your territory than the number of dice you roll. 
+
 ## Map
 
 - 6 continents divided into 42 territories.
@@ -64,3 +70,15 @@ Count the number of territories you currently occupy, then divide the total by t
 |5|12|
 |6|15|
 |7+|+5|
+
+**2 Extra if any territory owned**
+
+- If any of the 3 cards you trade in shows the picture of a territory you occupy: receive 2 extra armies and place both onto that particular territory.
+
+**Receive no more than 2 Extra**
+
+- You may receive no more than 2 extra armies above and beyond those you receive for the matched sets of cards you trade in.
+
+## Fortifying
+
+- At the end of your turn move as many armies as you’d like from (only) one of your territories into (only) oneof your adjacent territories. 
