@@ -5,7 +5,8 @@
 - [Board](#board)
 - [Averages for player](#averages-for-player)
 - [Rules](#rules)
-- [Chances outcomes](#chances-outcomes)
+- [Chances](#chances)
+- [Community Chest](#community-chest)
 
 ## Links
 
@@ -110,7 +111,9 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - If unimproved can mortgage
 - Lift the mortgage paying the mortgage + 10% interest
 
-## Chances outcomes
+## Chances
+
+- http://monopoly.wikia.com/wiki/Chance
 
 **Collect**
 
@@ -136,3 +139,31 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - Pay $25 for each house and $100 for each hotel
 - Pay $15 poor tax
 - Pay $50 each player
+
+## Community Chest
+
+- http://monopoly.wikia.com/wiki/Community_Chest
+
+**Collect**
+
+- Collect $200 Advance to Go
+- Collect $200 Bank error
+- Collect $50 From sale of stock
+- Collect $50 from every player for Grand Opera Night
+– Collect $100 Life insurance matures
+- Collect $20 Income tax refund
+- Collect $10 from each player, It is your birthday
+- Receive $25 consultancy fee
+- Collect $10 second prize in a beauty contest
+- Inherit $100
+
+**Jail**
+
+- Get Out of Jail Free, this card may be kept
+- Go to Jail, do not collect $200
+
+**Pay**
+
+- Pay $100 hospital fees
+- Pay $150 school fees
+- Pay $40 per house and $115 per hotel
