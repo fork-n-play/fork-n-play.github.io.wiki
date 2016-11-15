@@ -3,9 +3,9 @@
 - [Links](#links)
 - [Players](#players)
 - [Board](#board)
-- [Averages for player](averages-for-player)
-- [Rules](rules)
-- [Chances outcomes](chances-outcomes)
+- [Averages for player](#averages-for-player)
+- [Rules](#rules)
+- [Chances outcomes](#chances-outcomes)
 
 ## Links
 
