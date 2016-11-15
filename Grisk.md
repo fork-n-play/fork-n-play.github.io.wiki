@@ -94,7 +94,7 @@ The board can be simplified by turning it into a graph where the territories are
 |:-:|:-:|:-:|
 |3|42.28%|trade *or* wait|
 |4|81.70%|trade *or* wait|
-|5+|100%|trade **at least one set**, and **may trade** a second|
+|5+|100%|trade one and **may** trade a second|
 
 **Armies**
 
