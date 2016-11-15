@@ -9,6 +9,7 @@
 - [Fortifying](#fortifying)
 - [Variations](#variations)
 
+> **Grisk** The Git Conquest Game
 
 ##Links
 
