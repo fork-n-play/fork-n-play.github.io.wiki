@@ -18,7 +18,7 @@
 |Jail|Bug|
 |Go to Jail|Fatal Error|
 |Go|Release|
-|Free Parking|Mailstone|
+|Free Parking|Milestone|
 |Electricity|Database|
 |Water|Server|
 |Railroad|Software Package|
