@@ -167,3 +167,7 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - Pay $100 hospital fees
 - Pay $150 school fees
 - Pay $40 per house and $115 per hotel
+
+## TITLE DEED
+
+- [St. James Place](http://monopoly.wikia.com/wiki/St._James_Place)
