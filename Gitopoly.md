@@ -17,7 +17,8 @@
 
 ## Palyers
 
-Number of players 2 to 8.
+- Number of players: 2 to 8 (average 5)
+- Token is the avatar
 
 ## Board
 
@@ -174,3 +175,9 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - [Table in pounds](http://www.jdawiseman.com/papers/trivia/monopoly-rents.html)
 - [List](http://researchmaniacs.com/Games/Monopoly/Properties.html)
 - [Example: St. James Place](http://monopoly.wikia.com/wiki/St._James_Place)
+
+**Spreadsheet**
+
+- https://docs.google.com/spreadsheets/d/1MzeNvhCDcg1jsjplXS0enwC6qvA3W3uRqVPGr7BOVfY/pubhtml
+
+![](https://docs.google.com/spreadsheets/d/1MzeNvhCDcg1jsjplXS0enwC6qvA3W3uRqVPGr7BOVfY/pubchart?oid=1528864509&format=image)
