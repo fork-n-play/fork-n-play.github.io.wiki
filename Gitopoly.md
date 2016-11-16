@@ -3,7 +3,7 @@
 ## Conversions
 
 |Monopoly|Gitopoly|
-|:-|:-|
+|:--|:--|
 |Token|Avatar|
 |Money|Stars|
 |Street Group|Language|
