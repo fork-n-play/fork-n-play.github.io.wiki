@@ -170,4 +170,6 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 
 ## TITLE DEED
 
-- [St. James Place](http://monopoly.wikia.com/wiki/St._James_Place)
+- [Table in pounds](http://www.jdawiseman.com/papers/trivia/monopoly-rents.html)
+- [List](http://researchmaniacs.com/Games/Monopoly/Properties.html)
+- [Example: St. James Place](http://monopoly.wikia.com/wiki/St._James_Place)
