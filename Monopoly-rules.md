@@ -10,7 +10,7 @@
 
 ## Links
 
-- [Rules](http://archive.is/GpFna)
+- [Rules](http://www.hasbro.com/common/instruct/00009.pdf)
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
 - https://en.wikipedia.org/wiki/Monopoly_(game)
 
