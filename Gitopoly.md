@@ -2,10 +2,17 @@
 
 ## Conversions
 
+**Game**
+
 |Monopoly|Gitopoly|
 |:--|:--|
 |Token|Avatar|
 |Money|Stars|
+
+**Board**
+
+|Monopoly|Gitopoly|
+|:--|:--|
 |Street Group|Language|
 |Property|Repository|
 |Jail|Bug|
@@ -15,10 +22,13 @@
 |Electricity|Database|
 |Water|Server|
 |Railroad|Software Package|
-|Chances|Issues|
-|Community Chest|Pull Requests|
 
 **Cards**
+
+|Monopoly|Gitopoly|
+|:--|:--|
+|Chances|Issues|
+|Community Chest|Pull Requests|
 
 To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 
@@ -29,7 +39,7 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 |jail|Bug|
 |Advance|Commit|
 
-**Properties**
+**Properties Prices**
 
 |Monopoly|Gitopoly|
 |:--|:--|
