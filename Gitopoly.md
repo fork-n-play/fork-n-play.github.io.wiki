@@ -7,8 +7,11 @@
 |Token|Avatar|
 |Money|Stars|
 |Street Group|Language|
-|Property|Repo|
+|Property|Repository|
 |Jail|Bug|
+|Go to Jail|Fatal Error|
+|Go|Release|
+|Free Parking|Mailstone|
 |Electricity|Database|
 |Water|Server|
 |Railroad|Software Package|
@@ -17,17 +20,20 @@
 
 **Cards**
 
-- collect
-- pay
-- bug
-- move
+To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 
-**To use**
+|Monopoly|Gitopoly|
+|:--|:--|
+|Collect|Get Stars|
+|Pay|Loose Stars|
+|jail|Bug|
+|Advance|Commit|
 
-- branch
-- commit
-- code review
-- wiki
-- merge
-- rebase
-- squash
+**Properties**
+
+|Monopoly|Gitopoly|
+|:--|:--|
+|Rent|Give Stars|
+|Mortgage|Unmaintained|
+|House|Branch|
+|Hotel|Wiki|
