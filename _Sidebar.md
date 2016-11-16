@@ -11,6 +11,7 @@
 - **[TPC](TPC)**  
   *Three Player Chess*
 - **[Gitopoly](Gitopoly)**
+  - **[Monopoly rules](Monopoly-rules)**
 
 ##### Sports
 - **[GFL](GFL)**  
