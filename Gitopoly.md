@@ -7,6 +7,7 @@
 - [Rules](#rules)
 - [Chances](#chances)
 - [Community Chest](#community-chest)
+- [Title Deed](#title-deed)
 
 ## Links
 
