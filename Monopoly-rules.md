@@ -5,8 +5,7 @@
 - [Board](#board)
 - [Averages for player](#averages-for-player)
 - [Rules](#rules)
-- [Chances](#chances)
-- [Community Chest](#community-chest)
+- [Cards](#cards)
 - [Title Deed](#title-deed)
 
 ## Links
@@ -113,7 +112,12 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - If unimproved can mortgage
 - Lift the mortgage paying the mortgage + 10% interest
 
-## Chances
+## Cards
+
+- [Chances](#chances)
+- [Community Chest](#community-chest)
+
+### Chances
 
 - http://monopoly.wikia.com/wiki/Chance
 
@@ -142,7 +146,7 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 - Pay $15 poor tax
 - Pay $50 each player
 
-## Community Chest
+### Community Chest
 
 - http://monopoly.wikia.com/wiki/Community_Chest
 
