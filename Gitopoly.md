@@ -139,3 +139,21 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 - **`unmaintained`** (number)  
   Stars collected by the owner if kept unmaintained (75★).  
   Collects no rent.
+
+**Mailestone**
+
+- Take no action.
+
+**Release**
+
+- Collect 200★ every time landing or passing a release.
+
+**Fatal error**
+
+- You go to bug fixing.
+
+**Bug fixing**
+
+- You fix the bug if you throw double on the next 3 turns.
+- You fix the bug if you pay 50★.
+- You fix the bug after 3 turns spent fixing.
