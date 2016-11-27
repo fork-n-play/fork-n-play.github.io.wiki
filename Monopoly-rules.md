@@ -1,3 +1,6 @@
+> The HASBRO, PARKER BROTHERS, and MONOPOLY names and logos, the distinctive design of the gameboard, the four comer squares, the MR. MONOPOLY name and character, and each of the distinctive elements of the board and rules are trademarks of Hasbro for its property trading game and game equipment. 02004,2007 Hasbro, Pawtucket, RI 02862.  
+All Rights Reserved. ™ & ® denote U.S. Trademarks. 
+
 #### Table of Contents
 
 - [Links](#links)
@@ -10,7 +13,7 @@
 
 ## Links
 
-- [Rules](http://www.hasbro.com/common/instruct/00009.pdf)
+- [Rules (HASBRO)](http://www.hasbro.com/common/instruct/00009.pdf)
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
 - https://en.wikipedia.org/wiki/Monopoly_(game)
 
