@@ -96,7 +96,7 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 - **`maintained`** (number)  
   Star cost to keep the repository maintained.
 
-- **`rent`** (number)
+- **`rent`** (number)  
   Stars collected by the owner when a player land.  
   Unmaintained repositories collects no stars.  
   Double this rent if group owned.
@@ -133,7 +133,7 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
   Roll x 4 for one utility kind owner.  
   Roll x 10 if both utilities kind owned.
 
-- **`maintain`** (number)
+- **`maintain`** (number)  
   Star cost to maintain server or database (150★).
 
 - **`unmaintained`** (number)  
