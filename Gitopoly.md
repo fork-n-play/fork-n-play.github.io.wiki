@@ -104,6 +104,8 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 
 ## Space
 
+### Properties
+
 **Title deed**
 
 - **`name`** (string)  
@@ -156,6 +158,8 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
   Stars collected by the owner if kept unmaintained (75★).  
   Collects no rent.
 
+### Corners
+
 **Mailestone**
 
 - Take no action.
@@ -173,3 +177,8 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 - You fix the bug if you throw double on the next 3 turns.
 - You fix the bug if you pay 50★.
 - You fix the bug after 3 turns spent fixing.
+
+### Bild failure
+
+- Pay 75★
+- Pay 200★
