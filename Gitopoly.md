@@ -7,7 +7,7 @@
 |Monopoly|Gitopoly|
 |:--|:--|
 |**GAME**||
-|Token|Avatar|
+|Token|[Octodex](https://octodex.github.com/)|
 |Money|Stars|
 |**PROPERTIES**||
 |Street Group|Language|
