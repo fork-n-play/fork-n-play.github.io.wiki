@@ -104,6 +104,7 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 **Taxes**
 
 - Income, pay fixed $200
+- Luxury, pay fixed $75
 
 **Buildings**
 
