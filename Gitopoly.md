@@ -79,6 +79,7 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 |3|8|
 |2|6|
 |1|4|
+|0|3|
 
 **Normal (10)**
 
