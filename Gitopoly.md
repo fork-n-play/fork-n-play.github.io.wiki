@@ -39,7 +39,7 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 |:--|:--|
 |Collect|Get Stars|
 |Pay|Loose Stars|
-|jail|Bug|
+|Jail|Bug|
 |Advance|Commit|
 
 ## Board tile
