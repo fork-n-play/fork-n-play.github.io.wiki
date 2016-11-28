@@ -4,47 +4,34 @@
 
 ## Conversions
 
-**Game**
-
-|Monopoly|Gitopoly|
-|:--|:--|
-|Token|Avatar|
-|Money|Stars|
-
 **Board**
 
 |Monopoly|Gitopoly|
 |:--|:--|
+|**GAME**||
+|Token|Avatar|
+|Money|Stars|
+|**PROPERTIES**||
 |Street Group|Language|
 |Property|Repository|
-
-**Utilities**
-
-|Monopoly|Gitopoly|
-|:--|:--|
+|**PROPERTIES PRICES**||
+|Rent|Give Stars|
+|Cost|Maintained|
+|Mortgage|Unmaintained|
+|House|Branch|
+|Hotel|Wiki|
+|**UTILITIES**||
 |Electricity|Database|
 |Water|Server|
-
-**Railroads & taxes**
-
-|Monopoly|Gitopoly|
-|:--|:--|
+|**RAILROADS & TAXES**||
 |Railroad|Software Package|
 |Tax|Build Failure|
-
-**Corners**
-
-|Monopoly|Gitopoly|
-|:--|:--|
+|**CORNERS**||
 |Jail|Bug|
 |Go to Jail|Fatal Error|
 |Go|Release|
 |Free Parking|Milestone|
-
-**Cards**
-
-|Monopoly|Gitopoly|
-|:--|:--|
+|**CARDS**||
 |Chances|Issues|
 |Community Chest|Pull Requests|
 
@@ -56,16 +43,6 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 |Pay|Loose Stars|
 |jail|Bug|
 |Advance|Commit|
-
-**Properties Prices**
-
-|Monopoly|Gitopoly|
-|:--|:--|
-|Rent|Give Stars|
-|Cost|Maintained|
-|Mortgage|Unmaintained|
-|House|Branch|
-|Hotel|Wiki|
 
 ## Board tile
 
