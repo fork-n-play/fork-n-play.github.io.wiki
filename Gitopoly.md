@@ -4,8 +4,6 @@
 
 ## Conversions
 
-**Board**
-
 |Monopoly|Gitopoly|
 |:--|:--|
 |**GAME**||
