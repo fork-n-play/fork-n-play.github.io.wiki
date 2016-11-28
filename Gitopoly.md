@@ -17,14 +17,29 @@
 |:--|:--|
 |Street Group|Language|
 |Property|Repository|
+
+**Utilities**
+
+|Monopoly|Gitopoly|
+|:--|:--|
+|Electricity|Database|
+|Water|Server|
+
+**Railroads & taxes**
+
+|Monopoly|Gitopoly|
+|:--|:--|
+|Railroad|Software Package|
+|Tax|Build Failure|
+
+**Corners**
+
+|Monopoly|Gitopoly|
+|:--|:--|
 |Jail|Bug|
 |Go to Jail|Fatal Error|
 |Go|Release|
 |Free Parking|Milestone|
-|Electricity|Database|
-|Water|Server|
-|Railroad|Software Package|
-|Tax|Build Failure|
 
 **Cards**
 
