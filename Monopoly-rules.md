@@ -87,6 +87,8 @@ The Monopoly game-board consists of forty spaces (18+22) containing twenty-eight
 
 **Classic board template**
 
+**GO**, **JA**: Jail, **GJ**: Go to jain, **FP**: Free parking, **ST**: Street, **CH**: Chances, **CC**: Community chest, **RA**: Railroad, **EC** Electricity company, **WW**: Water works, **LT**: Luxury tax, **IT**: Income tax.
+
 ![](https://docs.google.com/drawings/d/16oxa7VopXId18kxyEvZGPIpptzt7-7R16EnxeK11pOE/pub?w=644&h=260)
 
 ## Rules
