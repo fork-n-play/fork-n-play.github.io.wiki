@@ -71,31 +71,15 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 
 **Spaces**
 
-|Repos|Spaces|
-|:-:|:-:|
-|6|10|
-|5|10|
-|4|10|
-|3|8|
-|2|6|
-|1|4|
-|0|3|
-
-**Normal (10)**
-
-|Repos|Corner|Packages|Pull Requests<br>Issues|Database<br>Server|Build Failure|
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|4|1|1|2|1|1|
-|5|1|1|2|0|1|
-|6|1|1|1|1|0|
-
-**Odd**
-
-|Repos|Corner|Packages|Pull Requests<br>Issues|Database<br>Server|Build Failure|
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|1|1|1|2|1|1|
-|2|1|1|2|0|1|
-|3|1|1|1|1|0|
+|Repositories|Corner|Packages|Pull Requests<br>Issues|Database<br>Server|Build Failure|Total spaces|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|0|1|0|1|1|0|3|
+|1|1|0|1|0|1|4|
+|2|1|1|2|0|0|6|
+|3|1|1|2|1|0|8|
+|4|1|1|2|1|1|10|
+|5|1|1|2|0|1|10|
+|6|1|1|1|1|0|10|
 
 **Colors**
 
