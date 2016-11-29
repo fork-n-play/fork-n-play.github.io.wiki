@@ -60,6 +60,8 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 |5|1|1|2|0|1|10|
 |6|1|1|1|1|0|10|
 
+![Tile templates](https://docs.google.com/drawings/d/e/2PACX-1vRsBZ1EM0NwAZmjogOapT-14_DAGZxjV0sq6BTPRMgK3c6oLCLnh9DFft6jgOqJYfmJ8wJmPDjG25hw/pub?w=642&h=451)
+
 **Colors**
 
 - YAML file: https://github.com/github/linguist/blob/master/lib/linguist/languages.yml
