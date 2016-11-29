@@ -4,43 +4,47 @@
 
 ## Conversions
 
-|Monopoly|Gitopoly|
-|:--|:--|
-|**GAME**||
-|Token|[Octodex](https://octodex.github.com/)|
-|Money|Stars|
-|**PROPERTIES**||
-|Street Group|Language|
-|Property|Repository|
-|**PROPERTIES PRICES**||
-|Rent|Give Stars|
-|Cost|Maintained|
-|Mortgage|Unmaintained|
-|House|Branch|
-|Hotel|Wiki|
-|**UTILITIES**||
-|Electricity|Database|
-|Water|Server|
-|**RAILROADS & TAXES**||
-|Railroad|Software Package|
-|Tax|Build Failure|
-|**CORNERS**||
-|Jail|Bug|
-|Go to Jail|Fatal Error|
-|Go|Release|
-|Free Parking|Milestone|
-|**CARDS**||
-|Chances|Issues|
-|Community Chest|Pull Requests|
+- Monopoly: Gitopoly
+
+**GAME**  
+- Token: [Octodex](https://octodex.github.com/)  
+- Money: Stars
+
+**PROPERTIES**
+- Street Group: Language
+- Property: Repository
+
+**PROPERTIES PRICES**
+- Rent: Give Stars
+- Cost: Maintained
+- Mortgage: Unmaintained
+- House: Branch
+- Hotel: Wiki
+
+**UTILITIES**
+- Electricity: Database
+- Water: Server
+
+**RAILROADS & TAXES**
+- Railroad: Software Package
+- Tax: Build Failure
+
+**CORNERS**
+- Jail: Bug
+- Go to Jail: Fatal Error
+- Go: Release
+- Free Parking: Milestone
+
+**CARDS**
+- Chances: Issues
+- Community Chest: Pull Requests
 
 To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 
-|Monopoly|Gitopoly|
-|:--|:--|
-|Collect|Get Stars|
-|Pay|Loose Stars|
-|Jail|Bug|
-|Advance|Commit|
+- Collect: Get Stars
+- Pay: Loose Stars
+- Jail: Bug
+- Advance: Commit
 
 ## Board tile
 
