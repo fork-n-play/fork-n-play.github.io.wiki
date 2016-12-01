@@ -62,6 +62,8 @@ To get and loose stars blame: forks, code reviews, merges, rebases, squashes
 
 ![Tile templates](https://docs.google.com/drawings/d/e/2PACX-1vRsBZ1EM0NwAZmjogOapT-14_DAGZxjV0sq6BTPRMgK3c6oLCLnh9DFft6jgOqJYfmJ8wJmPDjG25hw/pub?w=642&h=451)
 
+![Tile queque](https://docs.google.com/drawings/d/e/2PACX-1vSKFRKcvJCLtxxTqdj7uIRbC0ur3zTvYH_RBKJ9nyg6Iy2witXEvWx5Th1TW4brjDqnfzoORaoFe9dQ/pub?w=775&h=100)
+
 **Colors**
 
 - YAML file: https://github.com/github/linguist/blob/master/lib/linguist/languages.yml
