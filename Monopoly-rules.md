@@ -17,6 +17,7 @@ All Rights Reserved. ™ & ® denote U.S. Trademarks.
 - [Property_Values_Table](https://en.wikibooks.org/wiki/Monopoly/Official_Rules#Property_Values_Table)
 - http://monopoly.wikia.com/wiki/Special:Search
 - https://en.wikipedia.org/wiki/Monopoly_(game)
+- [Hi res title deeds](http://orig09.deviantart.net/42d9/f/2014/004/3/9/ultimate_monopoly_title_deeds_by_jonizaak-d6zx4u3.png)
 
 ## Palyers
 
