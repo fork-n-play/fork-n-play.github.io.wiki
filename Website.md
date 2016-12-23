@@ -1,16 +1,14 @@
 ## Build
 
-website is build on `master` branch, triggered in repository/settings/GitHub-Pages section.
-
+website is build on `master` branch, triggered in repository/settings/GitHub-Pages section.  
 Just check path when merging players pull requests.
 
 ## Jekyll
 
-Creating leagues and players create static pages and data files.
-
-Output is easy, use `_includes` templates for everything.
-
-Data in markdown format are rendered right away.
+Creating leagues and players create static pages and data files.  
+Output is easy, use `_includes` templates for everything.  
+Data in markdown format are rendered right away `{{ "Hello **Jekyll**" | markdownify }}`.  
+You can store your theme too and get it rendered via `{{ sass_code | sassify }}`.
 
 **Tools**
 
@@ -47,7 +45,7 @@ Get the game and just POST and PATCH content (commits), and can erase data (team
 
 ## Data hash
 
-`json` data can be base64 encoded and printed encoded by jekyll, a javascript function can loop through elements and decode.
+`json` data can be base64 encoded by javascript before pull request and printed encoded by jekyll, a javascript function can loop through elements and decode.
 
 ## Scripts
 
