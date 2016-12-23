@@ -1,6 +1,7 @@
 #### [Home](Home)
 
 - **[Theory](Theory)**
+- **[Website](Website)**
 - **[Links](Links)**
 - **[Json editor](Json-editor)**
 - **[Ideas](Ideas)**
