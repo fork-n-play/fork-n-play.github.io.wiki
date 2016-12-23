@@ -1,7 +1,8 @@
 ## Build
 
 website is build on `master` branch, triggered in repository/settings/GitHub-Pages section.  
-Just check path when merging players pull requests.
+Just check path when merging players pull requests.  
+you can even proof master game commits (test command)
 
 ## Jekyll
 
