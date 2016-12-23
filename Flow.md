@@ -6,7 +6,7 @@
 ## User
 
 - Fork and build (check)
-- Go to "manage team", json-editor, edit (join game) and pull request new files (settings, markdown for profile) in `_data/teams/:username/`
+- Go to "settings", json-editor, edit (join game) and pull request new files (settings, markdown for profile) in `_data/teams/:username/`, or edit pull request if still pending
 - Wait, nothing change (can you update? no, you loose changes)
 
 ## Owner
