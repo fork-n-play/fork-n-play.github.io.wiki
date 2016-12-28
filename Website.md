@@ -48,6 +48,6 @@ Get the game and just POST and PATCH content (commits), and can erase data (team
 
 ## Scripts
 
-- loggator
+- [loggator.js](https://github.com/starsystem/loggator.js)
 - check hidden links (guest, owner, org owner)
 - json-editor for inputs
