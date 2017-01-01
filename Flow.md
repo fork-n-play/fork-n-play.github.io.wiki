@@ -1,12 +1,12 @@
 ## Owner
 
 - Login
-- Go to "settings", json-editor, commits content (check if updated, commit to data file)
+- Go to "ADMIN", json-editor, commits content (check if updated, commit to data file)
 
 ## User
 
 - Fork and build (check)
-- Go to "settings", json-editor, edit (join game) and pull request new files (settings, markdown for profile) in `_data/teams/:username/`, or edit pull request if still pending
+- Go to "SETTINGS", json-editor, edit, join league in Home, pull request new files (settings, markdown for profile) in `_data/teams/:username/`, or edit pull request if still pending
 - Wait, nothing change (can you update? no, you loose changes)
 
 ## Owner
